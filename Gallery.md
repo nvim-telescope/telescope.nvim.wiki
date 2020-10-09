@@ -1,8 +1,7 @@
 Some examples of telescope configuration
 
 ## Padded dropdown menu in Norcalli's blue
-![](media/gallery/padded_dropdown_blue.png)
-
+![](https://user-images.githubusercontent.com/125701/95586779-6f379e00-0a41-11eb-8d36-88e10c431836.png)
 ```
 local dropdown_theme = require('telescope.themes').get_dropdown({
   results_height = 20;
@@ -19,8 +18,7 @@ local dropdown_theme = require('telescope.themes').get_dropdown({
 ```
 
 ## Padded full menu in Norcalli's blue
-![](media/gallery/padded_full_blue.png)
-
+![](https://user-images.githubusercontent.com/125701/95586787-72328e80-0a41-11eb-86e3-ec4ba66866f5.png)
 ```
 local full_theme = {
   winblend = 20;
