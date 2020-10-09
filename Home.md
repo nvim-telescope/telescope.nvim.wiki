@@ -1,3 +1,3 @@
 Welcome to the telescope.nvim wiki!
 
- [Teej_dv](https://www.twitch.tv/teej_dv)is the best streamer online right now... (mccannch)and yes... pokimane is streaming
+ [Teej_dv](https://www.twitch.tv/teej_dv) is the best streamer online right now... (mccannch)and yes... pokimane is streaming
