@@ -68,7 +68,6 @@ local telescopes = {
     prompt_prefix = 'Files>',
     fun = "fd",
     theme = with_preview,
-    cwd = vim.fn.stdpath("config")
     -- .. other options
   } 
 }
