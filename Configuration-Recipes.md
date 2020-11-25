@@ -1,5 +1,20 @@
 # Configuration Recipes 
 
+## Map <esc> to quit in insert mode
+
+```lua
+local actions = require('telescope.actions')
+require('telescope').setup{
+  defaults = {
+    mappings = {
+      i = {
+        ["<esc>"] = actions.close
+      },
+    },
+  }
+}
+```
+
 Here a few simple recipes to simply configuration telescope built-in and powered function.
 
 ### Having two different themes and applying them selectively.
