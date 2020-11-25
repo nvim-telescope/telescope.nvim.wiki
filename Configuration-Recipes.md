@@ -1,10 +1,8 @@
-# Configuration Recipes 
-
-Here a few simple recipes to demonstrate telescope's flexibility and power, or which may satisfy common alternate configurations.
+Here are a few simple recipes to demonstrate telescope's flexibility and power and to showcase common alternate configurations.
 
 ### Mapping `<Esc>` to quit in insert mode
 
-If you'd prefer Telescope not enter a normal-like mode when hitting escape (and instead exiting), you can map `<Esc>` to do so via:
+If you'd prefer Telescope not to enter a normal-like mode when hitting escape (and instead exiting), you can map `<Esc>` to do so via:
 
 ```lua
 local actions = require('telescope.actions')
