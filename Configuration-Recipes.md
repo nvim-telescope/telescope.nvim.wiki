@@ -23,7 +23,7 @@ require('telescope').setup{
 -- in lua/finders.lua
 local finders = {}
 
--- Dropdown list theme using a builtin theme definations :
+-- Dropdown list theme using a builtin theme definitions :
 local center_list = require'telescope.themes'.get_dropdown({
   winblend = 10,
   width = 0.5,
