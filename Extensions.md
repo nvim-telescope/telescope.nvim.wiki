@@ -2,6 +2,10 @@
 
 Here are a few simple guidelines to make an extension for Telescope:
 
+## Examples
+* [telescope-packer](https://github.com/nvim-telescope/telescope-packer.nvim.git)
+* [telescope-dap](https://github.com/nvim-telescope/telescope-dap.nvim.git)
+
 ## Extension folder structure
     .
     ├── README.md                   # README for your awesome extension
@@ -14,3 +18,5 @@ Here are a few simple guidelines to make an extension for Telescope:
                    ├─ file1.lua     # Break up the heavylifting in
                    ├─ file2.lua     # several files
                    └─ ...
+
+
