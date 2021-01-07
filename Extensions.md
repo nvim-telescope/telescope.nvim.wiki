@@ -11,7 +11,7 @@ Here are a few simple guidelines to make an extension for Telescope:
 - [telescope-vimspector.nvim](https://github.com/nvim-telescope/telescope-vimspector.nvim) - Integration for [vimspector](https://github.com/puremourning/vimspector)
 - [telescope-fzf-writer.nvim](https://github.com/nvim-telescope/telescope-fzf-writer.nvim) - Incorporating some fzf concepts with plenary jobs and telescope
 - [telescope-symbols.nvim](https://github.com/nvim-telescope/telescope-symbols.nvim) - Picking symbols and insert them at point.
-- [telescope-ghq.nvim](https://github.com/delphinus/telescope-ghq.nvim) - Integration with [ghq](https://github.com/x-motemen/ghq)
+- [telescope-ghq.nvim](https://github.com/nvim-telescope/telescope-ghq.nvim) - Integration with [ghq](https://github.com/x-motemen/ghq)
 
 ## Extension folder structure
     .
