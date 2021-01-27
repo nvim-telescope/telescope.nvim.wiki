@@ -14,7 +14,9 @@ Here are a few simple guidelines to make an extension for Telescope:
 - [telescope-ghq.nvim](https://github.com/nvim-telescope/telescope-ghq.nvim) - Integration with [ghq](https://github.com/x-motemen/ghq)
 - [telescope-frecency.nvim](https://github.com/nvim-telescope/telescope-frecency.nvim) - A "smart" picker using [Frecency Algorithm](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/Places/Frecency_algorithm) that can learn from your habit
 - [telescope-z.nvim](https://github.com/nvim-telescope/telescope-z.nvim) - Integration with [z](https://github.com/rupa/z)
-- [telescope-node-modules.nvim](https://github.com/nvim-telescope/telescope-node-modules.nvim) - List all node packages under `node_modules` directory## Extension folder structure
+- [telescope-node-modules.nvim](https://github.com/nvim-telescope/telescope-node-modules.nvim) - List all node packages under `node_modules` directory
+
+## Extension folder structure
     .
     ├── README.md                   # README for your awesome extension
     └── lua
