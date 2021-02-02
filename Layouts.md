@@ -41,6 +41,8 @@ Telescope support multiple layout that may appeal to different usecases. To chan
     |    Result    |
     +--------------+
 
+Center Prompt + Result on the screen. Preview takes remaining vertical space if used.
+
 #### Flex
 
 The flex layout is a combination of vertical and horizontal depending on screen width.
