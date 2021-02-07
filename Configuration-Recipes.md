@@ -1,5 +1,13 @@
 Here are a few simple recipes to demonstrate telescope's flexibility and power and to showcase common alternate configurations.
 
+## Table Of Contents
+- [Mapping `<Esc>` to quit in insert mode](mapping-esc-to-quit-in-insert-mode)
+- [Having two different themes and applying them selectively](having-two-different-themes-and-applying-them-selectively)
+- [Having a factory-like function based on a dict](having-a-factory-like-function-based-on-a-dict)
+- [Customize buffers display to look like LeaderF](customize-buffers-display-to-look-like-leaderf)
+
+---
+
 ### Mapping `<Esc>` to quit in insert mode
 
 If you'd prefer Telescope not to enter a normal-like mode when hitting escape (and instead exiting), you can map `<Esc>` to do so via:
