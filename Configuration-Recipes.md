@@ -5,6 +5,7 @@ Here are a few simple recipes to demonstrate telescope's flexibility and power a
 - [Having two different themes and applying them selectively](#having-two-different-themes-and-applying-them-selectively)
 - [Having a factory-like function based on a dict](#having-a-factory-like-function-based-on-a-dict)
 - [Customize buffers display to look like LeaderF](#customize-buffers-display-to-look-like-leaderf)
+- [Running external commands](#running-external-commands)
 
 ---
 
@@ -217,4 +218,26 @@ require('telescope.builtin').buffers({
   -- ...
   entry_maker = require'vimrc.telescope.my_make_entry'.gen_from_buffer_like_leaderf(),
 })
+```
+
+### Running external commands
+
+```lua
+local previewers = require('telescope.previewers')
+local pickers = require('telescope.pickers')
+local sorters = require('telescope.sorters')
+local finders = require('telescope.finders')
+
+pickers.new {
+  results_title = 'Resources',
+  -- Run an external command and show the results in the finder window
+  finder = finders.new_oneshot_job({'terraform', 'show'}),
+  sorter = sorters.get_fuzzy_file(),
+  previewer = previewers.new_termopen_previewer {
+    -- Execute another command using the highlighted entry
+    get_command = function(entry)
+      return {'terraform', 'state', 'list', entry.value}
+    end
+  },
+}:find()
 ```
