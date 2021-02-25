@@ -4,3 +4,4 @@ Welcome to the telescope.nvim wiki!
 * [Extensions](Extensions) - List of Telescope's extensions
 * [Gallery](Gallery) - Showcase of different configurations
 * [Layouts](Layouts) - Different configuration of Telescope's layout
+* [Showcase](Showcase) - Showcase of Telescope's builtin pickers
