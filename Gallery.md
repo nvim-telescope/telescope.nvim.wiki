@@ -36,3 +36,25 @@ local full_theme = {
   };
 }
 ```
+
+## Minimalist square box
+![](https://i.imgur.com/def3MZo.png)
+```lua
+local no_preview = function()
+  return require('telescope.themes').get_dropdown({
+    borderchars = {
+      { '─', '│', '─', '│', '┌', '┐', '┘', '└'},
+      prompt = {"─", "│", " ", "│", '┌', '┐', "│", "│"},
+      results = {"─", "│", "─", "│", "├", "┤", "┘", "└"},
+      preview = { '─', '│', '─', '│', '┌', '┐', '┘', '└'},
+    },
+    width = 0.8,
+    previewer = false,
+    prompt_title = false
+  })
+end
+
+-- then use it on whatever picker you want
+-- ex:
+require"telescope.builtin".current_buffer_fuzzy_find(no_preview())
+```
