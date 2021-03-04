@@ -31,6 +31,7 @@
   * [LSP Workspace Symbols](#lsp-workspace-symbols)
   * [LSP Code Actions](#lsp-code-actions)
   * [LSP Range Code Actions](#lsp-range-code-actions)
+  * [LSP Diagnostics](#lsp-diagnostics)
 - [Git Pickers](#git-pickers)
   * [Git Commits](#git-commits)
   * [Git Buffer Commits](#git-buffer-commits)
@@ -140,6 +141,9 @@ TBD
 
 ## LSP Range Code Actions
 TBD
+
+## LSP Diagnostics
+![lsp_diagnostics](https://raw.githubusercontent.com/tjdevries/media.repo/master/telescope.nvim/showcases/lsp_diagnostics.gif)
 
 
 # Git Pickers
