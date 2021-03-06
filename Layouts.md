@@ -64,3 +64,6 @@ Change the width of Telescope's preview window
 Flip the view of the current layout:
 - If using horizontal: setting mirror to `true` will swap the location of the results/prompt window and preview window
 - If using vertical: setting mirror to `true` will swap the location of the results and prompt windows
+
+#### scroll_speed
+Change the speed when scrolling through the previewer. Defaults to half of the previewer height.
