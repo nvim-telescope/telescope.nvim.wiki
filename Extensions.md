@@ -19,6 +19,7 @@ Here are a few simple guidelines to make an extension for Telescope:
 - [telescope-asynctasks.nvim](https://github.com/GustavoKatel/telescope-asynctasks.nvim) - Integration for [asynctasks](https://github.com/skywind3000/asynctasks.vim)
 - [telescope-ros.nvim](https://github.com/bi0ha2ard/telescope-ros.nvim) - Pick packages from ROS and ROS2 workspaces
 - [telescope-ultisnips.nvim](https://github.com/fhill2/telescope-ultisnips.nvim) - Integration for [ultisnips](https://github.com/SirVer/ultisnips)
+- [telescope_hoogle](https://github.com/luc-tielen/telescope_hoogle) - Live search Haskell functions and docs using Hoogle and Telescope!
 
 ## Extension folder structure
     .
