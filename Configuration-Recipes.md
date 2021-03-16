@@ -241,3 +241,27 @@ pickers.new {
   },
 }:find()
 ```
+
+
+### Falling back to find_files if git_files can't find a .git directory
+
+```lua
+-- telescope-config.lua
+local M = {}
+
+M.project_files = function()
+  local opts = {} -- define here if you want to define something
+  local ok = pcall(require'telescope.builtin'.git_files, opts)
+  if not ok then require'telescope.builtin'.find_files(opts) end
+end
+
+return M
+
+-- call via:
+-- :lua require'telescope-config'.project_files()
+
+-- example keymap:
+-- vim.api.nvim_set_keymap('n', '<Leader><Space>', '<CMD>lua require\'telescope-config\'.project_files()<CR>', {noremap = true, silent = true})
+```
+
+Credits to [@Conni2461 for the project_files snippet](https://github.com/nvim-telescope/telescope.nvim/issues/410#issuecomment-765656002).
