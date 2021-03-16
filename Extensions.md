@@ -20,6 +20,7 @@ Here are a few simple guidelines to make an extension for Telescope:
 - [telescope-ros.nvim](https://github.com/bi0ha2ard/telescope-ros.nvim) - Pick packages from ROS and ROS2 workspaces
 - [telescope-ultisnips.nvim](https://github.com/fhill2/telescope-ultisnips.nvim) - Integration for [ultisnips](https://github.com/SirVer/ultisnips)
 - [telescope_hoogle](https://github.com/luc-tielen/telescope_hoogle) - Live search Haskell functions and docs using Hoogle and Telescope!
+- [telescope-harpoon.nvim](https://github.com/brandoncc/telescope-harpoon.nvim) - Integration with [harpoon](https://github.com/ThePrimeagen/harpoon).
 
 ## Extension folder structure
     .
