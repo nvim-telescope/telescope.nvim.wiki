@@ -21,6 +21,7 @@ Here are a few simple guidelines to make an extension for Telescope:
 - [telescope-ultisnips.nvim](https://github.com/fhill2/telescope-ultisnips.nvim) - Integration for [ultisnips](https://github.com/SirVer/ultisnips)
 - [telescope_hoogle](https://github.com/luc-tielen/telescope_hoogle) - Live search Haskell functions and docs using Hoogle and Telescope!
 - [telescope-harpoon.nvim](https://github.com/brandoncc/telescope-harpoon.nvim) - Integration with [harpoon](https://github.com/ThePrimeagen/harpoon)
+- [telescope-tele-tabby[(https://github.com/TC72/telescope-tele-tabby.nvim) - Tab switcher
 
 ## Extension folder structure
     .
