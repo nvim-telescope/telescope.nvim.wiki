@@ -22,7 +22,7 @@ Here are a few simple guidelines to make an extension for Telescope:
 - [telescope_hoogle](https://github.com/luc-tielen/telescope_hoogle) - Live search Haskell functions and docs using Hoogle and Telescope!
 - [telescope-harpoon.nvim](https://github.com/brandoncc/telescope-harpoon.nvim) - Integration with [harpoon](https://github.com/ThePrimeagen/harpoon)
 - [telescope-tele-tabby.nvim](https://github.com/TC72/telescope-tele-tabby.nvim) - Tab switcher
-- [telescope-lsp-handlers.nvim](https://github.com/gbrlsnchs/telescope-lsp-handlers.nvim) - LSP handlers for built-in LSP commands
+- [telescope-lsp-handlers.nvim](https://github.com/gbrlsnchs/telescope-lsp-handlers.nvim) - Handlers for built-in LSP commands
 
 ## Extension folder structure
     .
