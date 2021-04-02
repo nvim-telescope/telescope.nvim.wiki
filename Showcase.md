@@ -31,7 +31,10 @@
   * [LSP Workspace Symbols](#lsp-workspace-symbols)
   * [LSP Code Actions](#lsp-code-actions)
   * [LSP Range Code Actions](#lsp-range-code-actions)
-  * [LSP Diagnostics](#lsp-diagnostics)
+  * [LSP Completion](#lsp-completion)
+  * [LSP Definitions](#lsp-definitions)
+  * [LSP Docuemnt Diagnostics](#lsp-document-diagnostics)
+  * [LSP Workspace Diagnostics](#lsp-workspace-diagnostics)
 - [Git Pickers](#git-pickers)
   * [Git Commits](#git-commits)
   * [Git Buffer Commits](#git-buffer-commits)
@@ -142,9 +145,17 @@ TBD
 ## LSP Range Code Actions
 TBD
 
-## LSP Diagnostics
-![lsp_diagnostics](https://raw.githubusercontent.com/tjdevries/media.repo/master/telescope.nvim/showcases/lsp_diagnostics.gif)
+## LSP Definitions
+![lsp_definitions](https://github.com/tjdevries/media.repo/blob/master/telescope.nvim/showcases/lsp_definitions.gif)
 
+## LSP Completion
+![lsp_completion](https://github.com/tjdevries/media.repo/blob/master/telescope.nvim/showcases/lsp_completion.gif)
+
+## LSP Document Diagnostics
+![lsp_document_diagnostics](https://github.com/tjdevries/media.repo/blob/master/telescope.nvim/showcases/lsp_document_diagnostics.gif)
+
+## LSP Workspace Diagnostics
+![lsp__workspace_diagnostics](https://github.com/tjdevries/media.repo/blob/master/telescope.nvim/showcases/lsp_workspace_diagnostics.gif)
 
 # Git Pickers
 ## Git Commits
