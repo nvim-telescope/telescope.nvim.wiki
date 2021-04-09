@@ -33,7 +33,7 @@
   * [LSP Range Code Actions](#lsp-range-code-actions)
   * [LSP Completion](#lsp-completion)
   * [LSP Definitions](#lsp-definitions)
-  * [LSP Docuemnt Diagnostics](#lsp-document-diagnostics)
+  * [LSP Document Diagnostics](#lsp-document-diagnostics)
   * [LSP Workspace Diagnostics](#lsp-workspace-diagnostics)
 - [Git Pickers](#git-pickers)
   * [Git Commits](#git-commits)
