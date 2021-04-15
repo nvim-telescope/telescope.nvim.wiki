@@ -23,6 +23,7 @@ Here are a few simple guidelines to make an extension for Telescope:
 - [telescope-harpoon.nvim](https://github.com/brandoncc/telescope-harpoon.nvim) - Integration with [harpoon](https://github.com/ThePrimeagen/harpoon)
 - [telescope-tele-tabby.nvim](https://github.com/TC72/telescope-tele-tabby.nvim) - Tab switcher
 - [telescope-lsp-handlers.nvim](https://github.com/gbrlsnchs/telescope-lsp-handlers.nvim) - Handlers for built-in LSP commands
+- [telescope-coc.nvim](https://github.com/fannheyward/telescope-coc.nvim) - Integration with coc.nvim
 
 ## Extension folder structure
     .
