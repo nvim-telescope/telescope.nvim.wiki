@@ -24,6 +24,7 @@ Here are a few simple guidelines to make an extension for Telescope:
 - [telescope-tele-tabby.nvim](https://github.com/TC72/telescope-tele-tabby.nvim) - Tab switcher
 - [telescope-lsp-handlers.nvim](https://github.com/gbrlsnchs/telescope-lsp-handlers.nvim) - Handlers for built-in LSP commands
 - [telescope-coc.nvim](https://github.com/fannheyward/telescope-coc.nvim) - Integration with [coc.nvim](https://github.com/neoclide/coc.nvim)
+- [telescope-bookmarks.nvim](https://github.com/dhruvmanila/telescope-bookmarks.nvim) - Open your browser bookmarks from Neovim using Telescope
 
 ## Extension folder structure
     .
