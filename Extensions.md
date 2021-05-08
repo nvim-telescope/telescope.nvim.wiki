@@ -27,6 +27,7 @@ Here are a few simple guidelines to make an extension for Telescope:
 - [telescope-bookmarks.nvim](https://github.com/dhruvmanila/telescope-bookmarks.nvim) - Open your browser bookmarks from Neovim using Telescope
 - [session-lens](https://github.com/rmagatti/session-lens) - A Session Switcher extension built on top of [auto-session](https://github.com/auto-session)
 - [telescope-openbrowser.nvim](https://github.com/tamago324/telescope-openbrowser.nvim) Integration for [open-browser.vim](https://github.com/tyru/open-browser.vim) with telescope.nvim.
+- [telescope-vim-bookmarks.nvim](https://github.com/tom-anders/telescope-vim-bookmarks.nvim) Integration with the [vim-bookmarks](https://github.com/MattesGroeger/vim-bookmarks) plugin
 
 ## Extension folder structure
     .
