@@ -3,7 +3,7 @@
 Here are a few simple guidelines to make an extension for Telescope:
 
 ## Examples
-
+- [cheatsheet.nvim](https://github.com/sudormrfbin/cheatsheet.nvim) - Cheatsheet plugin for neovim with Telescope as UI
 - [telescope-zoxide](https://github.com/jvgrootveld/telescope-zoxide) - Integration with [zoxide](https://github.com/ajeetdsouza/zoxide), a smart directory picker that tracks your usage.
 - [telescope-fzy-native.nvim](https://github.com/nvim-telescope/telescope-fzy-native.nvim) - Native FZY sorter that uses compiled C to do the matching
 - [telescope-dap.nvim](https://github.com/nvim-telescope/telescope-dap.nvim) - [`nvim-dap`](https://github.com/mfussenegger/nvim-dap) integration
