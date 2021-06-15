@@ -23,8 +23,8 @@ local setup = function()
   require('telescope').setup{
     defaults = {
       path_display = {
-        shorten_path,
-        absolute,
+        'shorten_path',
+        'absolute',
       },
     }
   }
