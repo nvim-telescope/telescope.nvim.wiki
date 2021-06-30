@@ -31,6 +31,7 @@ Here are a few simple guidelines to make an extension for Telescope:
 - [telescope-openbrowser.nvim](https://github.com/tamago324/telescope-openbrowser.nvim) Integration for [open-browser.vim](https://github.com/tyru/open-browser.vim) with telescope.nvim.
 - [telescope-vim-bookmarks.nvim](https://github.com/tom-anders/telescope-vim-bookmarks.nvim) Integration with the [vim-bookmarks](https://github.com/MattesGroeger/vim-bookmarks) plugin
 - [telescope-heading.nvim](https://github.com/crispgm/telescope-heading.nvim) Simple telescope.nvim picker which allows switching between Markdown headings.
+- [telescope-tmux.nvim](https://github.com/camgraff/telescope-tmux.nvim) Integration for [tmux](https://github.com/tmux/tmux)
 
 
 ## Extension folder structure
