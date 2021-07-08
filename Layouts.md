@@ -1,8 +1,8 @@
 ## Layout Options
 
-Telescope support multiple layout that may appeal to different usecases. To change telescope layout, simply change the value of `layout_strategy` to one of the following layouts. 
+Telescope support multiple layout that may appeal to different usecases. To change telescope layout, simply change the value of `layout_strategy` to one of the following layouts:
 
-#### Horizontal
+#### `horizontal`
 
 ```
    +-----------------+---------------------+
@@ -15,7 +15,7 @@ Telescope support multiple layout that may appeal to different usecases. To chan
    +-----------------+---------------------+
 ```
 
-#### Vertical
+#### `vertical`
 
     +-----------------+
     |    Previewer    |
@@ -29,7 +29,7 @@ Telescope support multiple layout that may appeal to different usecases. To chan
     |     Prompt      |
     +-----------------+
 
-#### Center
+#### `center`
 
     +--------------+
     |    Preview   |
@@ -46,7 +46,6 @@ Center Prompt + Result on the screen. Preview takes remaining vertical space if 
 #### Flex
 
 The flex layout is a combination of vertical and horizontal depending on screen width.
-
 
 ## Layout Defaults
 All of the settings below can be set inside of the `layout_defaults` setting in order to override default Telescope behavior. They can be set for both vertical and horizontal configurations, see the README's sample config for what the overrides would look like.
