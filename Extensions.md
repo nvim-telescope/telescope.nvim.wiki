@@ -3,41 +3,68 @@
 Here are a few simple guidelines to make an extension for Telescope:
 
 ## Examples
-- [cheatsheet.nvim](https://github.com/sudormrfbin/cheatsheet.nvim) - Cheatsheet plugin for neovim with Telescope as UI
-- [telescope-zoxide](https://github.com/jvgrootveld/telescope-zoxide) - Integration with [zoxide](https://github.com/ajeetdsouza/zoxide), a smart directory picker that tracks your usage.
-- [telescope-fzf-native.nvim](https://github.com/nvim-telescope/telescope-fzf-native.nvim) - Native FZF sorter that uses compiled C to do matching
-- [telescope-fzy-native.nvim](https://github.com/nvim-telescope/telescope-fzy-native.nvim) - Native FZY sorter that uses compiled C to do the matching
-- [telescope-dap.nvim](https://github.com/nvim-telescope/telescope-dap.nvim) - [`nvim-dap`](https://github.com/mfussenegger/nvim-dap) integration
-- [telescope-packer.nvim](https://github.com/nvim-telescope/telescope-packer.nvim) - A Telescope extension that provides extra functionality for Packer.nvim
-- [telescope-github.nvim](https://github.com/nvim-telescope/telescope-github.nvim) - Integration with github cli
-- [telescope-media-files.nvim](https://github.com/nvim-telescope/telescope-media-files.nvim) - Preview images, pdf, epub, video, and fonts from Neovim using Telescope.
-- [telescope-vimspector.nvim](https://github.com/nvim-telescope/telescope-vimspector.nvim) - Integration for [vimspector](https://github.com/puremourning/vimspector)
-- [telescope-fzf-writer.nvim](https://github.com/nvim-telescope/telescope-fzf-writer.nvim) - Incorporating some fzf concepts with plenary jobs and telescope
-- [telescope-symbols.nvim](https://github.com/nvim-telescope/telescope-symbols.nvim) - Picking symbols and insert them at point.
-- [telescope-ghq.nvim](https://github.com/nvim-telescope/telescope-ghq.nvim) - Integration with [ghq](https://github.com/x-motemen/ghq)
-- [telescope-repo.nvim](https://github.com/cljoly/telescope-repo.nvim) - Jump into the repositories (git, mercurial…) of your filesystem
-- [telescope-frecency.nvim](https://github.com/nvim-telescope/telescope-frecency.nvim) - A "smart" picker using [Frecency Algorithm](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/Places/Frecency_algorithm) that can learn from your habit
-- [telescope-z.nvim](https://github.com/nvim-telescope/telescope-z.nvim) - Integration with [z](https://github.com/rupa/z)
-- [telescope-node-modules.nvim](https://github.com/nvim-telescope/telescope-node-modules.nvim) - List all node packages under `node_modules` directory
-- [telescope-project.nvim](https://github.com/nvim-telescope/telescope-project.nvim) - Switch between projects
-- [telescope-asynctasks.nvim](https://github.com/GustavoKatel/telescope-asynctasks.nvim) - Integration for [asynctasks](https://github.com/skywind3000/asynctasks.vim)
-- [telescope-ros.nvim](https://github.com/bi0ha2ard/telescope-ros.nvim) - Pick packages from ROS and ROS2 workspaces
-- [telescope-ultisnips.nvim](https://github.com/fhill2/telescope-ultisnips.nvim) - Integration for [ultisnips](https://github.com/SirVer/ultisnips)
-- [telescope_hoogle](https://github.com/luc-tielen/telescope_hoogle) - Live search Haskell functions and docs using Hoogle and Telescope!
-- [telescope-harpoon.nvim](https://github.com/brandoncc/telescope-harpoon.nvim) - Integration with [harpoon](https://github.com/ThePrimeagen/harpoon)
-- [telescope-tele-tabby.nvim](https://github.com/TC72/telescope-tele-tabby.nvim) - Tab switcher
-- [telescope-lsp-handlers.nvim](https://github.com/gbrlsnchs/telescope-lsp-handlers.nvim) - Handlers for built-in LSP commands
-- [telescope-coc.nvim](https://github.com/fannheyward/telescope-coc.nvim) - Integration with [coc.nvim](https://github.com/neoclide/coc.nvim)
-- [telescope-bookmarks.nvim](https://github.com/dhruvmanila/telescope-bookmarks.nvim) - Open your browser bookmarks from Neovim using Telescope
-- [session-lens](https://github.com/rmagatti/session-lens) - A Session Switcher extension built on top of [auto-session](https://github.com/auto-session)
-- [telescope-openbrowser.nvim](https://github.com/tamago324/telescope-openbrowser.nvim) Integration for [open-browser.vim](https://github.com/tyru/open-browser.vim) with telescope.nvim.
-- [telescope-vim-bookmarks.nvim](https://github.com/tom-anders/telescope-vim-bookmarks.nvim) Integration with the [vim-bookmarks](https://github.com/MattesGroeger/vim-bookmarks) plugin
-- [telescope-heading.nvim](https://github.com/crispgm/telescope-heading.nvim) Switch between Markdown (also ReStructuredText, OrgMode and, AsciiDoc) headings.
-- [telescope-tmux.nvim](https://github.com/camgraff/telescope-tmux.nvim) - Integration for [tmux](https://github.com/tmux/tmux)
-- [telescope-emoji.nvim](https://github.com/xiyaowong/telescope-emoji.nvim) - Find emojis😃
-- [telescope-opds](https://github.com/kolja/telescope-opds) - browse opds catalogs
-- [goimpl.nvim](https://github.com/edolphin-ydf/goimpl.nvim) - generate interface stubs for a type
-- [nvim-neoclip.lua](https://github.com/AckslD/nvim-neoclip.lua) - clipboard manager
+
+<!-- Please append your extensions at the bottom, not at the top. Also make sure its inserted in the correct table -->
+
+### Sorter
+
+Its suggested to install one native sorter, for better performance
+
+| Extension                                                                                | Description                                                                    |
+|------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| [telescope-fzf-native.nvim](https://github.com/nvim-telescope/telescope-fzf-native.nvim) | Native FZF sorter that uses compiled C to do the matching, supports fzf syntax |
+| [telescope-fzy-native.nvim](https://github.com/nvim-telescope/telescope-fzy-native.nvim) | Native FZY sorter that uses compiled C to do the matching                      |
+
+Benchmarks to show the performance difference. Done with a early version of `plenary.benchmark`.
+The benchmark between fzf-native and fzy-native isn't that meaningful. The benefit of fzf-native is the support with the fzf syntax.
+
+[[./imgs/bench1.png]]
+[[./imgs/bench2.png]]
+
+### Different Plugins with telescope integration
+
+| Extension                                                                                | Description                                                                    |
+|------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| [telescope-frecency.nvim](https://github.com/nvim-telescope/telescope-frecency.nvim)     | A "smart" picker using [Frecency Algorithm](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/Places/Frecency_algorithm) that can learn from your habit |
+| [octo.nvim](https://github.com/pwntester/octo.nvim)                                      | Edit and review GitHub issues and pull requests from the comfort of your favorite editor with telescope integration |
+| [telescope-project.nvim](https://github.com/nvim-telescope/telescope-project.nvim)       | Switch between projects                                                        |
+| [telescope-github.nvim](https://github.com/nvim-telescope/telescope-github.nvim)         | Integration with github cli                                                    |
+| [telescope-media-files.nvim](https://github.com/nvim-telescope/telescope-media-files.nvim) | Preview images, pdf, epub, video, and fonts from Neovim using Telescope      |
+| [telescope-fzf-writer.nvim](https://github.com/nvim-telescope/telescope-fzf-writer.nvim) | Incorporating some fzf concepts with plenary jobs and Telescope                |
+| [telescope-symbols.nvim](https://github.com/nvim-telescope/telescope-symbols.nvim)       | Picking symbols and insert them at point                                       |
+| [telescope-ghq.nvim](https://github.com/nvim-telescope/telescope-ghq.nvim)               | Integration with [ghq](https://github.com/x-motemen/ghq)                       |
+| [telescope-repo.nvim](https://github.com/cljoly/telescope-repo.nvim)                     | Jump into the repositories (git, mercurial…) of your filesystem                |
+| [telescope-node-modules.nvim](https://github.com/nvim-telescope/telescope-node-modules.nvim) | List all node packages under `node_modules` directory                      |
+| [telescope-z.nvim](https://github.com/nvim-telescope/telescope-z.nvim)                   | Integration with [z](https://github.com/rupa/z)                                |
+| [telescope-ros.nvim](https://github.com/bi0ha2ard/telescope-ros.nvim)                    | Pick packages from ROS and ROS2 workspaces                                     |
+| [telescope_hoogle](https://github.com/luc-tielen/telescope_hoogle)                       | Live search Haskell functions and docs using Hoogle and Telescope!             |
+| [telescope-tele-tabby.nvim](https://github.com/TC72/telescope-tele-tabby.nvim)           | Tab switcher                                                                   |
+| [telescope-lsp-handlers.nvim](https://github.com/gbrlsnchs/telescope-lsp-handlers.nvim)  | Handlers for built-in LSP commands                                             |
+| [telescope-bookmarks.nvim](https://github.com/dhruvmanila/telescope-bookmarks.nvim)      | Open your browser bookmarks from Neovim using Telescope                        |
+| [telescope-heading.nvim](https://github.com/crispgm/telescope-heading.nvim)              | Switch between Markdown (also ReStructuredText, OrgMode and, AsciiDoc) headings |
+| [telescope-emoji.nvim](https://github.com/xiyaowong/telescope-emoji.nvim)                | Find emojis😃                                                                  |
+| [telescope-opds](https://github.com/kolja/telescope-opds)                                | browse opds catalogs                                                           |
+| [goimpl.nvim](https://github.com/edolphin-ydf/goimpl.nvim)                               | generate interface stubs for a type                                            |
+| [nvim-neoclip.lua](https://github.com/AckslD/nvim-neoclip.lua)                           | clipboard manager                                                              |
+| [cheatsheet.nvim](https://github.com/sudormrfbin/cheatsheet.nvim)                        | Cheatsheet plugin for neovim with Telescope as UI                              |
+
+### Extensions that offere telescope integration for another plugin
+
+| Extension                                                                                | Description                                                                    |
+|------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| [telescope-dap.nvim](https://github.com/nvim-telescope/telescope-dap.nvim)               | [`nvim-dap`](https://github.com/mfussenegger/nvim-dap) integration             |
+| [telescope-packer.nvim](https://github.com/nvim-telescope/telescope-packer.nvim)         | A Telescope extension that provides extra functionality for Packer.nvim        |
+| [telescope-vimspector.nvim](https://github.com/nvim-telescope/telescope-vimspector.nvim) | Integration for [vimspector](https://github.com/puremourning/vimspector)       |
+| [telescope-asynctasks.nvim](https://github.com/GustavoKatel/telescope-asynctasks.nvim)   | Integration for [asynctasks](https://github.com/skywind3000/asynctasks.vim)    |
+| [telescope-ultisnips.nvim](https://github.com/fhill2/telescope-ultisnips.nvim)           | Integration for [ultisnips](https://github.com/SirVer/ultisnips)               |
+| [telescope-harpoon.nvim](https://github.com/brandoncc/telescope-harpoon.nvim)            | Integration with [harpoon](https://github.com/ThePrimeagen/harpoon)            |
+| [telescope-coc.nvim](https://github.com/fannheyward/telescope-coc.nvim)                  | Integration with [coc.nvim](https://github.com/neoclide/coc.nvim)              |
+| [session-lens](https://github.com/rmagatti/session-lens)                                 | A Session Switcher extension built on top of [auto-session](https://github.com/auto-session) |
+| [telescope-openbrowser.nvim](https://github.com/tamago324/telescope-openbrowser.nvim)    | Integration for [open-browser.vim](https://github.com/tyru/open-browser.vim) with Telescope.nvim |
+| [telescope-vim-bookmarks.nvim](https://github.com/tom-anders/telescope-vim-bookmarks.nvim) | Integration with the [vim-bookmarks](https://github.com/MattesGroeger/vim-bookmarks) plugin |
+| [telescope-tmux.nvim](https://github.com/camgraff/telescope-tmux.nvim)                   | Integration for [tmux](https://github.com/tmux/tmux)                            |
+| [telescope-zoxide](https://github.com/jvgrootveld/telescope-zoxide)                      | Integration with [zoxide](https://github.com/ajeetdsouza/zoxide), a smart directory picker that tracks your usage |
+>>>>>>> 43390d1 ([WIP]: Fri Jul 16 10:00:09 AM CEST 2021)
 
 
 ## Extension folder structure
@@ -45,12 +72,10 @@ Here are a few simple guidelines to make an extension for Telescope:
     ├── README.md                   # README for your awesome extension
     └── lua
         ├── tests                   # TODO: Layout for unit tests
-        └── telescope                
+        └── telescope
             └── _extensions         # The underscore is significant
                 ├─ plugin_name.lua  # Init and register your extension
                 └─ plugin_name
                    ├─ file1.lua     # Break up the heavylifting in
                    ├─ file2.lua     # several files
                    └─ ...
-
-

@@ -1,13 +1,26 @@
-Here are a few simple recipes to demonstrate telescope's flexibility and power and to showcase common alternate configurations.
+A place for the community to share configurations and custom pickers that dont fit into core or an extension
 
 ## Table Of Contents
-- [Mapping `<Esc>` to quit in insert mode](#mapping-esc-to-quit-in-insert-mode)
-- [Having two different themes and applying them selectively](#having-two-different-themes-and-applying-them-selectively)
-- [Having a factory-like function based on a dict](#having-a-factory-like-function-based-on-a-dict)
-- [Customize buffers display to look like LeaderF](#customize-buffers-display-to-look-like-leaderf)
-- [Running external commands](#running-external-commands)
+- [Mappings](#mappings)
+  - [Mapping `<Esc>` to quit in insert mode](#mapping-esc-to-quit-in-insert-mode)
+- [Pickers](#pickers)
+  - [Falling back to find_files if git_files can't find a .git directory](#falling-back-to-find_files-if-git_files-can-t-find-a-git-directory)
+- [Previewer](#previewers)
+  - [Disable highlighting for certain files](#disable-highlighting-for-certain-files)
+  - [Ignore files bigger than a threshold](#ignore-files-bigger-than-a-threshold)
+  - [Enable regex highlighting for certain filetypes](#enable-regex-highlighting-for-certain-filetypes)
+  - [Dont preview binaries](#dont-preview-binaries)
+- [Actions](#actions)
+- [Themes](#themes)
+  - [Having two different themes and applying them selectively](#having-two-different-themes-and-applying-them-selectively)
+- [Others](#others)
+  - [Having a factory-like function based on a dict](#having-a-factory-like-function-based-on-a-dict)
+  - [Customize buffers display to look like LeaderF](#customize-buffers-display-to-look-like-leaderf)
+  - [Running external commands](#running-external-commands)
 
 ---
+
+## Mappings
 
 ### Mapping `<Esc>` to quit in insert mode
 
@@ -26,9 +39,160 @@ require('telescope').setup{
 }
 ```
 
+## Pickers
+
+### Falling back to find_files if git_files can't find a .git directory
+
+```lua
+-- telescope-config.lua
+local M = {}
+
+M.project_files = function()
+  local opts = {} -- define here if you want to define something
+  local ok = pcall(require'telescope.builtin'.git_files, opts)
+  if not ok then require'telescope.builtin'.find_files(opts) end
+end
+
+return M
+
+-- call via:
+-- :lua require'telescope-config'.project_files()
+
+-- example keymap:
+-- vim.api.nvim_set_keymap('n', '<Leader><Space>', '<CMD>lua require\'telescope-config\'.project_files()<CR>', {noremap = true, silent = true})
+```
+
+Credits to [@Conni2461 for the project_files snippet](https://github.com/nvim-telescope/telescope.nvim/issues/410#issuecomment-765656002).
+
+## Previewers
+
+### Disable highlighting for certain files
+
+```lua
+local previewers = require('telescope.previewers')
+
+local _bad = { '.*%.csv', '.*%.lua' } -- Put all filetypes that slow you down in this array
+local bad_files = function(filepath)
+  for _, v in ipairs(_bad) do
+    if filepath:match(v) then
+      return false
+    end
+  end
+
+  return true
+end
+
+local new_maker = function(filepath, bufnr, opts)
+  opts = opts or {}
+  if opts.use_ft_detect == nil then opts.use_ft_detect = true end
+  opts.use_ft_detect = opts.use_ft_detect == false and false or bad_files(filepath)
+  previewers.buffer_previewer_maker(filepath, bufnr, opts)
+end
+
+require('telescope').setup {
+  defaults = {
+    buffer_previewer_maker = new_maker,
+  }
+}
+```
+
+Credit: @Conni2461
+
+### Ignore files bigger than a threshold
+
+```lua
+local previewers = require('telescope.previewers')
+
+local new_maker = function(filepath, bufnr, opts)
+  opts = opts or {}
+
+  filepath = vim.fn.expand(filepath)
+  vim.loop.fs_stat(filepath, function(_, stat)
+    if not stat then return end
+    if stat.size > 100000 then
+      return
+    else
+      previewers.buffer_previewer_maker(filepath, bufnr, opts)
+    end
+  end)
+end
+
+require('telescope').setup {
+  defaults = {
+    buffer_previewer_maker = new_maker,
+  }
+}
+```
+
+Credit: @Conni2461
+
+### Enable regex highlighting for certain filetypes
+
+```lua
+local previewers = require('telescope.previewers')
+local putils = require('telescope.previewers.utils')
+local pfiletype = require('plenary.filetype')
+
+local new_maker = function(filepath, bufnr, opts)
+  opts = opts or {}
+  if opts.use_ft_detect == nil then
+    local ft = pfiletype.detect(filepath)
+    -- Here for example you can say: if ft == "xyz" then this_regex_highlighing else nothing end
+    opts.use_ft_detect = false
+    putils.regex_highlighter(bufnr, ft)
+  end
+  previewers.buffer_previewer_maker(filepath, bufnr, opts)
+end
+
+require('telescope').setup {
+  defaults = {
+    buffer_previewer_maker = new_maker,
+  }
+}
+```
+
+Credit: @Conni2461
+
+### Dont preview binaries
+
+```lua
+local previewers = require('telescope.previewers')
+local Job = require('plenary.job')
+local new_maker = function(filepath, bufnr, opts)
+  filepath = vim.fn.expand(filepath)
+  Job:new({
+    command = 'file',
+    args = { '--mime-type', '-b', filepath },
+    on_exit = function(j)
+      local mime_type = vim.split(j:result()[1], '/')[1]
+      if mime_type == "text" then
+        previewers.buffer_previewer_maker(filepath, bufnr, opts)
+      else
+        -- maybe we want to write something to the buffer here
+        vim.schedule(function()
+          vim.api.nvim_buf_set_lines(bufnr, 0, -1, false, { 'BINARY' })
+        end)
+      end
+    end
+  }):sync()
+end
+
+require('telescope').setup {
+  defaults = {
+    buffer_previewer_maker = new_maker,
+  }
+}
+```
+
+Credit: @Conni2461
+
+## Actions
+
+## Themes
+
 ### Having two different themes and applying them selectively.
 
-```lua 
+```lua
 -- in lua/finders.lua
 local finders = {}
 
@@ -70,9 +234,11 @@ end
 return finders
 
 -- make sure to map it:
--- nnoremap <leader>ff :lua require'finders'.fd_in_nvim()<cr> 
+-- nnoremap <leader>ff :lua require'finders'.fd_in_nvim()<cr>
 -- nnoremap <leader>ff :lua require'finders'.fd()<cr>
 ```
+
+## Others
 
 ### Having a factory-like function based on a dict
 
@@ -87,30 +253,30 @@ local telescopes = {
     theme = center_list,
     cwd = vim.fn.stdpath("config")
     -- .. other options
-  } 
+  }
   fd = {
     prompt_prefix = 'Files>',
     fun = "fd",
     theme = with_preview,
     -- .. other options
-  } 
+  }
 }
 
 main.run = function(str, theme)
   local base, fun, opts
-  if not telescopes[str] then 
+  if not telescopes[str] then
     fun = str
     opts = theme or {}
     --return print("Sorry not found")
-  else 
+  else
     base = telescopes[str]
     fun = base.fun; theme = base.theme
     base.theme = nil; base.fun = nil
-    opts = vim.tbl_extend("force", theme, base) 
+    opts = vim.tbl_extend("force", theme, base)
   end
   if str then
     return require'telescope.builtin'[fun](opts)
-  else 
+  else
     return print("You need to a set a default function")
     -- return require'telescope.builtin'.find_files(opts)
   end
@@ -125,7 +291,6 @@ return main
 ### Customize buffers display to look like LeaderF
 
 <div style="text-align:center"><img alt="telescope_like_leaderf" src="https://user-images.githubusercontent.com/16581287/103161563-1a791780-4827-11eb-8fe5-a808d05f315b.png"></div>
-
 
 ```lua
 -- In: lua/rc/telescope/my_make_entry.lua
@@ -220,6 +385,8 @@ require('telescope.builtin').buffers({
 })
 ```
 
+Credit: @elianiva
+
 ### Running external commands
 
 ```lua
@@ -241,27 +408,3 @@ pickers.new {
   },
 }:find()
 ```
-
-
-### Falling back to find_files if git_files can't find a .git directory
-
-```lua
--- telescope-config.lua
-local M = {}
-
-M.project_files = function()
-  local opts = {} -- define here if you want to define something
-  local ok = pcall(require'telescope.builtin'.git_files, opts)
-  if not ok then require'telescope.builtin'.find_files(opts) end
-end
-
-return M
-
--- call via:
--- :lua require'telescope-config'.project_files()
-
--- example keymap:
--- vim.api.nvim_set_keymap('n', '<Leader><Space>', '<CMD>lua require\'telescope-config\'.project_files()<CR>', {noremap = true, silent = true})
-```
-
-Credits to [@Conni2461 for the project_files snippet](https://github.com/nvim-telescope/telescope.nvim/issues/410#issuecomment-765656002).
