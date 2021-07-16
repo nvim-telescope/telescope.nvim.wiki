@@ -33,6 +33,7 @@ Here are a few simple guidelines to make an extension for Telescope:
 - [telescope-heading.nvim](https://github.com/crispgm/telescope-heading.nvim) Simple telescope.nvim picker which allows switching between Markdown headings.
 - [telescope-tmux.nvim](https://github.com/camgraff/telescope-tmux.nvim) - Integration for [tmux](https://github.com/tmux/tmux)
 - [telescope-emoji.nvim](https://github.com/xiyaowong/telescope-emoji.nvim) - Find emojis😃
+- [telescope-opds](https://github.com/kolja/telescope-opds) - browse opds catalogs
 
 
 ## Extension folder structure
