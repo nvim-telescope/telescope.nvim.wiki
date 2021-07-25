@@ -14,6 +14,7 @@ Here are a few simple guidelines to make an extension for Telescope:
 - [telescope-fzf-writer.nvim](https://github.com/nvim-telescope/telescope-fzf-writer.nvim) - Incorporating some fzf concepts with plenary jobs and telescope
 - [telescope-symbols.nvim](https://github.com/nvim-telescope/telescope-symbols.nvim) - Picking symbols and insert them at point.
 - [telescope-ghq.nvim](https://github.com/nvim-telescope/telescope-ghq.nvim) - Integration with [ghq](https://github.com/x-motemen/ghq)
+- [telescope-repo.nvim](https://github.com/cljoly/telescope-repo.nvim) - Jump into the repositories (git, mercurial…) of your filesystem
 - [telescope-frecency.nvim](https://github.com/nvim-telescope/telescope-frecency.nvim) - A "smart" picker using [Frecency Algorithm](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/Places/Frecency_algorithm) that can learn from your habit
 - [telescope-z.nvim](https://github.com/nvim-telescope/telescope-z.nvim) - Integration with [z](https://github.com/rupa/z)
 - [telescope-node-modules.nvim](https://github.com/nvim-telescope/telescope-node-modules.nvim) - List all node packages under `node_modules` directory
