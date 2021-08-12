@@ -35,6 +35,7 @@ Here are a few simple guidelines to make an extension for Telescope:
 - [telescope-tmux.nvim](https://github.com/camgraff/telescope-tmux.nvim) - Integration for [tmux](https://github.com/tmux/tmux)
 - [telescope-emoji.nvim](https://github.com/xiyaowong/telescope-emoji.nvim) - Find emojis😃
 - [telescope-opds](https://github.com/kolja/telescope-opds) - browse opds catalogs
+- [goimpl.nvim](https://github.com/edolphin-ydf/goimpl.nvim) - generate interface stubs for a type
 
 
 ## Extension folder structure
