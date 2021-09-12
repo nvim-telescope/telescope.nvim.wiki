@@ -18,9 +18,6 @@ Its suggested to install one native sorter, for better performance
 Benchmarks to show the performance difference. Done with a early version of `plenary.benchmark`.
 The benchmark between fzf-native and fzy-native isn't that meaningful. The benefit of fzf-native is the support with the fzf syntax.
 
-![benchmark 1][./imgs/bench1.png]
-![benchmark 2][./imgs/bench2.png]
-
 ### Different Plugins with telescope integration
 
 | Extension                                                                                | Description                                                                    |
