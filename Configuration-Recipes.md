@@ -4,7 +4,7 @@ A place for the community to share configurations and custom pickers that dont f
 - [Mappings](#mappings)
   - [Mapping `<Esc>` to quit in insert mode](#mapping-esc-to-quit-in-insert-mode)
 - [Pickers](#pickers)
-  - [Falling back to find_files if git_files can't find a .git directory](#falling-back-to-find_files-if-git_files-can-t-find-a-git-directory)
+  - [Falling back to find_files if git_files can't find a .git directory](#falling-back-to-find_files-if-git_files-cant-find-a-git-directory)
 - [Previewer](#previewers)
   - [Disable highlighting for certain files](#disable-highlighting-for-certain-files)
   - [Ignore files bigger than a threshold](#ignore-files-bigger-than-a-threshold)
