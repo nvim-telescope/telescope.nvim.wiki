@@ -49,7 +49,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [nvim-neoclip.lua](https://github.com/AckslD/nvim-neoclip.lua)                           | clipboard manager                                                              |
 | [cheatsheet.nvim](https://github.com/sudormrfbin/cheatsheet.nvim)                        | Cheatsheet plugin for neovim with Telescope as UI                              |
 
-### Extensions that offere telescope integration for another plugin
+### Extensions that offers telescope integration for another plugin
 
 | Extension                                                                                | Description                                                                    |
 |------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
