@@ -4,18 +4,18 @@ Here are a few simple guidelines to make an extension for Telescope:
 
 ## Examples
 
-<!-- Please append your extensions at the bottom, not at the top. Also make sure its inserted in the correct table -->
+<!-- Please append your extensions at the bottom, not at the top. Also, make sure its inserted in the correct table -->
 
 ### Sorter
 
-Its suggested to install one native sorter, for better performance
+It's suggested to install one native sorter, for better performance
 
 | Extension                                                                                | Description                                                                    |
 |------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
 | [telescope-fzf-native.nvim](https://github.com/nvim-telescope/telescope-fzf-native.nvim) | Native FZF sorter that uses compiled C to do the matching, supports fzf syntax |
 | [telescope-fzy-native.nvim](https://github.com/nvim-telescope/telescope-fzy-native.nvim) | Native FZY sorter that uses compiled C to do the matching                      |
 
-Benchmarks to show the performance difference. Done with a early version of `plenary.benchmark`. The benchmark was done by calculating the score for 240201 file strings in a table. For each `score > 0` we also calculated the positions (this is the slower part for both algorithms, and telescope tends to only do this for the displayed results, usually less than 50 entries).
+Benchmarks to show the performance difference. Done with an early version of `plenary.benchmark`. The benchmark was done by calculating the score for 240201 file strings in a table. For each `score > 0` we also calculated the positions (this is the slower part for both algorithms, and telescope tends to only do this for the displayed results, usually less than 50 entries).
 
 The benchmark between fzf-native and fzy-native isn't that meaningful. The benefit of fzf-native is the support with the fzf syntax.
 
@@ -65,7 +65,6 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-vim-bookmarks.nvim](https://github.com/tom-anders/telescope-vim-bookmarks.nvim) | Integration with the [vim-bookmarks](https://github.com/MattesGroeger/vim-bookmarks) plugin |
 | [telescope-tmux.nvim](https://github.com/camgraff/telescope-tmux.nvim)                   | Integration for [tmux](https://github.com/tmux/tmux)                            |
 | [telescope-zoxide](https://github.com/jvgrootveld/telescope-zoxide)                      | Integration with [zoxide](https://github.com/ajeetdsouza/zoxide), a smart directory picker that tracks your usage |
->>>>>>> 43390d1 ([WIP]: Fri Jul 16 10:00:09 AM CEST 2021)
 
 
 ## Extension folder structure
@@ -77,6 +76,6 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
             └── _extensions         # The underscore is significant
                 ├─ plugin_name.lua  # Init and register your extension
                 └─ plugin_name
-                   ├─ file1.lua     # Break up the heavylifting in
+                   ├─ file1.lua     # Break up the heavy-lifting in
                    ├─ file2.lua     # several files
                    └─ ...
