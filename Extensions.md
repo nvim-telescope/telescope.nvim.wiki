@@ -60,7 +60,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-ultisnips.nvim](https://github.com/fhill2/telescope-ultisnips.nvim)           | Integration for [ultisnips](https://github.com/SirVer/ultisnips)               |
 | [telescope-harpoon.nvim](https://github.com/brandoncc/telescope-harpoon.nvim)            | Integration with [harpoon](https://github.com/ThePrimeagen/harpoon)            |
 | [telescope-coc.nvim](https://github.com/fannheyward/telescope-coc.nvim)                  | Integration with [coc.nvim](https://github.com/neoclide/coc.nvim)              |
-| [session-lens](https://github.com/rmagatti/session-lens)                                 | A Session Switcher extension built on top of [auto-session](https://github.com/auto-session) |
+| [session-lens](https://github.com/rmagatti/session-lens)                                 | A Session Switcher extension built on top of [auto-session](https://github.com/rmagatti/auto-session) |
 | [telescope-openbrowser.nvim](https://github.com/tamago324/telescope-openbrowser.nvim)    | Integration for [open-browser.vim](https://github.com/tyru/open-browser.vim) with Telescope.nvim |
 | [telescope-vim-bookmarks.nvim](https://github.com/tom-anders/telescope-vim-bookmarks.nvim) | Integration with the [vim-bookmarks](https://github.com/MattesGroeger/vim-bookmarks) plugin |
 | [telescope-tmux.nvim](https://github.com/camgraff/telescope-tmux.nvim)                   | Integration for [tmux](https://github.com/tmux/tmux)                            |
