@@ -50,6 +50,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-tmuxinator.nvim](https://github.com/danielpieper/telescope-tmuxinator.nvim)   | tmuxinator integration                                                              |
 | [cheatsheet.nvim](https://github.com/sudormrfbin/cheatsheet.nvim)                        | Cheatsheet plugin for neovim with Telescope as UI                              |
 | [telescope-hop.nvim](https://github.com/nvim-telescope/telescope-hop.nvim)               | Navigate, select, and perform actions with motions inspired by hop.nvim    |
+| [scaladex.nvim](https://github.com/softinio/scaladex.nvim)                       | Search & add [scaladex](https://index.scala-lang.org/) for dependencies/libraries for your scala projects!             |
 
 ### Extensions that offer Telescope integration for another plugin
 
