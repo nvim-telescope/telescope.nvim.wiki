@@ -39,6 +39,27 @@ require('telescope').setup{
 }
 ```
 
+### Add mapping to toggle the preview
+
+If you want to add a mapping to toggle the previewer (when applicable), you can map it using the `toggle_preview` action.
+For example, you can map `<M-p>` to do so via:
+
+```lua
+local action_layout = require('telescope.actions.layout')
+require('telescope').setup{
+  defaults = {
+    mappings = {
+      n = {
+        ['<M-p>'] = action_layout.toggle_preview
+      },
+      i = {
+        ['<M-p>'] = action_layout.toggle_preview
+      },
+    },
+  }
+}
+```
+
 ## Pickers
 
 ### Falling back to find_files if git_files can't find a .git directory
