@@ -207,6 +207,7 @@ require('telescope').setup {
 
 Credit: @Conni2461
 
+
 ## Actions
 
 ## Themes
