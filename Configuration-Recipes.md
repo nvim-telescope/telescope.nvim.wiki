@@ -5,6 +5,7 @@ A place for the community to share configurations and custom pickers that dont f
   - [Mapping `<Esc>` to quit in insert mode](#mapping-esc-to-quit-in-insert-mode)
 - [Pickers](#pickers)
   - [Falling back to find_files if git_files can't find a .git directory](#falling-back-to-find_files-if-git_files-cant-find-a-git-directory)
+  - [Remove ./ from fd results](#remove-from-fd-results)
 - [Previewer](#previewers)
   - [Disable highlighting for certain files](#disable-highlighting-for-certain-files)
   - [Ignore files bigger than a threshold](#ignore-files-bigger-than-a-threshold)
@@ -84,6 +85,25 @@ return M
 ```
 
 Credits to [@Conni2461 for the project_files snippet](https://github.com/nvim-telescope/telescope.nvim/issues/410#issuecomment-765656002).
+
+### Remove ./ from fd results
+
+Require at least fd v0.8.3. Prior to this version there shouldn't be a `./`
+
+```lua
+telescope.setup {
+  defaults = {
+    -- ....
+  },
+  pickers = {
+    find_files = {
+      find_command = { "fd", "--type", "f", "--strip-cwd-prefix" }
+    },
+  }
+}
+```
+
+Credits to [@numToStr](https://github.com/nvim-telescope/telescope.nvim/pull/1532)
 
 ## Previewers
 
