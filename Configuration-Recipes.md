@@ -6,6 +6,7 @@ A place for the community to share configurations and custom pickers that dont f
 - [Pickers](#pickers)
   - [Falling back to find_files if git_files can't find a .git directory](#falling-back-to-find_files-if-git_files-cant-find-a-git-directory)
   - [Remove ./ from fd results](#remove--from-fd-results)
+  - [Ripgrep Remove indentation](#ripgrep-remove-indentation)
 - [Previewer](#previewers)
   - [Disable highlighting for certain files](#disable-highlighting-for-certain-files)
   - [Ignore files bigger than a threshold](#ignore-files-bigger-than-a-threshold)
