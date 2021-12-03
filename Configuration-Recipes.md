@@ -28,8 +28,8 @@ A place for the community to share configurations and custom pickers that dont f
 If you'd prefer Telescope not to enter a normal-like mode when hitting escape (and instead exiting), you can map `<Esc>` to do so via:
 
 ```lua
-local actions = require('telescope.actions')
-require('telescope').setup{
+local actions = require("telescope.actions")
+require("telescope").setup{
   defaults = {
     mappings = {
       i = {
@@ -46,15 +46,15 @@ If you want to add a mapping to toggle the previewer (when applicable), you can 
 For example, you can map `<M-p>` to do so via:
 
 ```lua
-local action_layout = require('telescope.actions.layout')
-require('telescope').setup{
+local action_layout = require("telescope.actions.layout")
+require("telescope").setup{
   defaults = {
     mappings = {
       n = {
-        ['<M-p>'] = action_layout.toggle_preview
+        ["<M-p>"] = action_layout.toggle_preview
       },
       i = {
-        ['<M-p>'] = action_layout.toggle_preview
+        ["<M-p>"] = action_layout.toggle_preview
       },
     },
   }
@@ -71,17 +71,17 @@ local M = {}
 
 M.project_files = function()
   local opts = {} -- define here if you want to define something
-  local ok = pcall(require'telescope.builtin'.git_files, opts)
-  if not ok then require'telescope.builtin'.find_files(opts) end
+  local ok = pcall(require"telescope.builtin".git_files, opts)
+  if not ok then require"telescope.builtin".find_files(opts) end
 end
 
 return M
 
 -- call via:
--- :lua require'telescope-config'.project_files()
+-- :lua require"telescope-config".project_files()
 
 -- example keymap:
--- vim.api.nvim_set_keymap('n', '<Leader><Space>', '<CMD>lua require\'telescope-config\'.project_files()<CR>', {noremap = true, silent = true})
+-- vim.api.nvim_set_keymap("n", "<Leader><Space>", "<CMD>lua require'telescope-config'.project_files()<CR>", {noremap = true, silent = true})
 ```
 
 Credits to [@Conni2461 for the project_files snippet](https://github.com/nvim-telescope/telescope.nvim/issues/410#issuecomment-765656002).
@@ -91,7 +91,7 @@ Credits to [@Conni2461 for the project_files snippet](https://github.com/nvim-te
 Require at least fd v0.8.3. Prior to this version there shouldn't be a `./`
 
 ```lua
-telescope.setup {
+require("telescope").setup {
   defaults = {
     -- ....
   },
@@ -105,14 +105,36 @@ telescope.setup {
 
 Credits to [@numToStr](https://github.com/nvim-telescope/telescope.nvim/pull/1532)
 
+### ripgrep remove indentation
+
+To trim the indentation at the beginning of presented line in the result window,
+change the defaults like shown below:
+
+```lua
+require("telescope").setup {
+  defaults = {
+    vimgrep_arguments = {
+      "rg",
+      "--color=never",
+      "--no-heading",
+      "--with-filename",
+      "--line-number",
+      "--column",
+      "--smart-case",
+      "--trim" -- add this value
+    }
+  }
+}
+```
+
 ## Previewers
 
 ### Disable highlighting for certain files
 
 ```lua
-local previewers = require('telescope.previewers')
+local previewers = require("telescope.previewers")
 
-local _bad = { '.*%.csv', '.*%.lua' } -- Put all filetypes that slow you down in this array
+local _bad = { ".*%.csv", ".*%.lua" } -- Put all filetypes that slow you down in this array
 local bad_files = function(filepath)
   for _, v in ipairs(_bad) do
     if filepath:match(v) then
@@ -130,7 +152,7 @@ local new_maker = function(filepath, bufnr, opts)
   previewers.buffer_previewer_maker(filepath, bufnr, opts)
 end
 
-require('telescope').setup {
+require("telescope").setup {
   defaults = {
     buffer_previewer_maker = new_maker,
   }
@@ -142,7 +164,7 @@ Credit: @Conni2461
 ### Ignore files bigger than a threshold
 
 ```lua
-local previewers = require('telescope.previewers')
+local previewers = require("telescope.previewers")
 
 local new_maker = function(filepath, bufnr, opts)
   opts = opts or {}
@@ -158,7 +180,7 @@ local new_maker = function(filepath, bufnr, opts)
   end)
 end
 
-require('telescope').setup {
+require("telescope").setup {
   defaults = {
     buffer_previewer_maker = new_maker,
   }
@@ -170,9 +192,9 @@ Credit: @Conni2461
 ### Enable regex highlighting for certain filetypes
 
 ```lua
-local previewers = require('telescope.previewers')
-local putils = require('telescope.previewers.utils')
-local pfiletype = require('plenary.filetype')
+local previewers = require("telescope.previewers")
+local putils = require("telescope.previewers.utils")
+local pfiletype = require("plenary.filetype")
 
 local new_maker = function(filepath, bufnr, opts)
   opts = opts or {}
@@ -185,7 +207,7 @@ local new_maker = function(filepath, bufnr, opts)
   previewers.buffer_previewer_maker(filepath, bufnr, opts)
 end
 
-require('telescope').setup {
+require("telescope").setup {
   defaults = {
     buffer_previewer_maker = new_maker,
   }
@@ -197,28 +219,28 @@ Credit: @Conni2461
 ### Dont preview binaries
 
 ```lua
-local previewers = require('telescope.previewers')
-local Job = require('plenary.job')
+local previewers = require("telescope.previewers")
+local Job = require("plenary.job")
 local new_maker = function(filepath, bufnr, opts)
   filepath = vim.fn.expand(filepath)
   Job:new({
-    command = 'file',
-    args = { '--mime-type', '-b', filepath },
+    command = "file",
+    args = { "--mime-type", "-b", filepath },
     on_exit = function(j)
-      local mime_type = vim.split(j:result()[1], '/')[1]
+      local mime_type = vim.split(j:result()[1], "/")[1]
       if mime_type == "text" then
         previewers.buffer_previewer_maker(filepath, bufnr, opts)
       else
         -- maybe we want to write something to the buffer here
         vim.schedule(function()
-          vim.api.nvim_buf_set_lines(bufnr, 0, -1, false, { 'BINARY' })
+          vim.api.nvim_buf_set_lines(bufnr, 0, -1, false, { "BINARY" })
         end)
       end
     end
   }):sync()
 end
 
-require('telescope').setup {
+require("telescope").setup {
   defaults = {
     buffer_previewer_maker = new_maker,
   }
@@ -239,7 +261,7 @@ Credit: @Conni2461
 local finders = {}
 
 -- Dropdown list theme using a builtin theme definitions :
-local center_list = require'telescope.themes'.get_dropdown({
+local center_list = require"telescope.themes".get_dropdown({
   winblend = 10,
   width = 0.5,
   prompt = " ",
@@ -261,23 +283,23 @@ local with_preview = {
 -- Find in neovim config with center theme
 finders.fd_in_nvim = function()
   local opts = vim.deepcopy(center_list)
-  opts.prompt_prefix = 'Nvim>'
+  opts.prompt_prefix = "Nvim>"
   opts.cwd = vim.fn.stdpath("config")
-  require'telescope.builtin'.fd(opts)
+  require"telescope.builtin".fd(opts)
 end
 
 -- Find files with_preview settings
 function fd()
   local opts = vim.deepcopy(with_preview)
-  opts.prompt_prefix = 'FD>'
-  require'telescope.builtin'.fd(opts)
+  opts.prompt_prefix = "FD>"
+  require"telescope.builtin".fd(opts)
 end
 
 return finders
 
 -- make sure to map it:
--- nnoremap <leader>ff :lua require'finders'.fd_in_nvim()<cr>
--- nnoremap <leader>ff :lua require'finders'.fd()<cr>
+-- nnoremap <leader>ff :lua require"finders".fd_in_nvim()<cr>
+-- nnoremap <leader>ff :lua require"finders".fd()<cr>
 ```
 
 ## Others
@@ -290,14 +312,14 @@ local with_preview -- check the above snippet
 local main = {}
 local telescopes = {
   fd_nvim = {
-    prompt_prefix = 'Nvim>',
+    prompt_prefix = "Nvim>",
     fun = "fd",
     theme = center_list,
     cwd = vim.fn.stdpath("config")
     -- .. other options
   }
   fd = {
-    prompt_prefix = 'Files>',
+    prompt_prefix = "Files>",
     fun = "fd",
     theme = with_preview,
     -- .. other options
@@ -317,17 +339,17 @@ main.run = function(str, theme)
     opts = vim.tbl_extend("force", theme, base)
   end
   if str then
-    return require'telescope.builtin'[fun](opts)
+    return require"telescope.builtin"[fun](opts)
   else
     return print("You need to a set a default function")
-    -- return require'telescope.builtin'.find_files(opts)
+    -- return require"telescope.builtin".find_files(opts)
   end
 end
 
 return main
 -- make sure to map it:
--- nnoremap <leader>ff :lua require'main'.run('fd')<cr>
--- nnoremap <leader>ff :lua require'main'.run('fd_in_nvim')<cr>
+-- nnoremap <leader>ff :lua require"main".run("fd")<cr>
+-- nnoremap <leader>ff :lua require"main".run("fd_in_nvim")<cr>
 ```
 
 ### Customize buffers display to look like LeaderF
@@ -338,15 +360,15 @@ return main
 -- In: lua/rc/telescope/my_make_entry.lua
 local my_make_entry = {}
 
-local devicons = require'nvim-web-devicons'
-local entry_display = require('telescope.pickers.entry_display')
+local devicons = require"nvim-web-devicons"
+local entry_display = require("telescope.pickers.entry_display")
 
 local filter = vim.tbl_filter
 local map = vim.tbl_map
 
 function my_make_entry.gen_from_buffer_like_leaderf(opts)
   opts = opts or {}
-  local default_icons, _ = devicons.get_icon('file', '', {default = true})
+  local default_icons, _ = devicons.get_icon("file", "", {default = true})
 
   local bufnrs = filter(function(b)
     return 1 == vim.fn.buflisted(b)
@@ -358,7 +380,7 @@ function my_make_entry.gen_from_buffer_like_leaderf(opts)
   local max_bufname = math.max(
     unpack(
       map(function(bufnr)
-        return vim.fn.strdisplaywidth(vim.fn.fnamemodify(vim.api.nvim_buf_get_name(bufnr), ':p:t'))
+        return vim.fn.strdisplaywidth(vim.fn.fnamemodify(vim.api.nvim_buf_get_name(bufnr), ":p:t"))
       end, bufnrs)
     )
   )
@@ -385,16 +407,16 @@ function my_make_entry.gen_from_buffer_like_leaderf(opts)
   end
 
   return function(entry)
-    local bufname = entry.info.name ~= "" and entry.info.name or '[No Name]'
-    local hidden = entry.info.hidden == 1 and 'h' or 'a'
-    local readonly = vim.api.nvim_buf_get_option(entry.bufnr, 'readonly') and '=' or ' '
-    local changed = entry.info.changed == 1 and '+' or ' '
+    local bufname = entry.info.name ~= "" and entry.info.name or "[No Name]"
+    local hidden = entry.info.hidden == 1 and "h" or "a"
+    local readonly = vim.api.nvim_buf_get_option(entry.bufnr, "readonly") and "=" or " "
+    local changed = entry.info.changed == 1 and "+" or " "
     local indicator = entry.flag .. hidden .. readonly .. changed
 
-    local dir_name = vim.fn.fnamemodify(bufname, ':p:h')
-    local file_name = vim.fn.fnamemodify(bufname, ':p:t')
+    local dir_name = vim.fn.fnamemodify(bufname, ":p:h")
+    local file_name = vim.fn.fnamemodify(bufname, ":p:t")
 
-    local icons, highlight = devicons.get_icon(bufname, string.match(bufname, '%a+$'), { default = true })
+    local icons, highlight = devicons.get_icon(bufname, string.match(bufname, "%a+$"), { default = true })
 
     return {
       valid = true,
@@ -421,9 +443,9 @@ return my_make_entry
 
 -- Use in telescope buffers
 
-require('telescope.builtin').buffers({
+require("telescope.builtin").buffers({
   -- ...
-  entry_maker = require'vimrc.telescope.my_make_entry'.gen_from_buffer_like_leaderf(),
+  entry_maker = require"vimrc.telescope.my_make_entry".gen_from_buffer_like_leaderf(),
 })
 ```
 
@@ -432,20 +454,20 @@ Credit: @elianiva
 ### Running external commands
 
 ```lua
-local previewers = require('telescope.previewers')
-local pickers = require('telescope.pickers')
-local sorters = require('telescope.sorters')
-local finders = require('telescope.finders')
+local previewers = require("telescope.previewers")
+local pickers = require("telescope.pickers")
+local sorters = require("telescope.sorters")
+local finders = require("telescope.finders")
 
 pickers.new {
-  results_title = 'Resources',
+  results_title = "Resources",
   -- Run an external command and show the results in the finder window
-  finder = finders.new_oneshot_job({'terraform', 'show'}),
+  finder = finders.new_oneshot_job({"terraform", "show"}),
   sorter = sorters.get_fuzzy_file(),
   previewer = previewers.new_termopen_previewer {
     -- Execute another command using the highlighted entry
     get_command = function(entry)
-      return {'terraform', 'state', 'list', entry.value}
+      return {"terraform", "state", "list", entry.value}
     end
   },
 }:find()
