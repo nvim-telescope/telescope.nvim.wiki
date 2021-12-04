@@ -7,6 +7,7 @@ A place for the community to share configurations and custom pickers that dont f
   - [Falling back to find_files if git_files can't find a .git directory](#falling-back-to-find_files-if-git_files-cant-find-a-git-directory)
   - [Remove ./ from fd results](#remove--from-fd-results)
   - [Ripgrep Remove indentation](#ripgrep-remove-indentation)
+  - [change directory](#change-directory)
 - [Previewer](#previewers)
   - [Disable highlighting for certain files](#disable-highlighting-for-certain-files)
   - [Ignore files bigger than a threshold](#ignore-files-bigger-than-a-threshold)
@@ -127,6 +128,35 @@ require("telescope").setup {
   }
 }
 ```
+
+### Change directory
+
+This is a snippet on how you can add change directory functionality to some pickers, like find files.
+
+```lua
+require("telescope").setup {
+  defaults = {
+    -- ....
+  },
+  pickers = {
+    find_files = {
+      mappings = {
+        n = {
+          ["cd"] = function(prompt_bufnr)
+            local selection = require("telescope.actions.state").get_selected_entry()
+            local dir = vim.fn.fnamemodify(selection.path, ":p:h")
+            require("telescope.actions").close(prompt_bufnr)
+            -- Depending on what you want put `cd`, `lcd`, `tcd`
+            vim.cmd(string.format("silent lcd %s", dir))
+          end
+        }
+      }
+    },
+  }
+}
+```
+
+Credits to [@ranjithshegde](https://github.com/nvim-telescope/telescope.nvim/pull/644)
 
 ## Previewers
 
