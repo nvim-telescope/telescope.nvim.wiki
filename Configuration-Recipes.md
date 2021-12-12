@@ -495,10 +495,19 @@ pickers.new {
   -- Run an external command and show the results in the finder window
   finder = finders.new_oneshot_job({"terraform", "show"}),
   sorter = sorters.get_fuzzy_file(),
-  previewer = previewers.new_termopen_previewer {
-    -- Execute another command using the highlighted entry
-    get_command = function(entry)
-      return {"terraform", "state", "list", entry.value}
+  previewer = previewers.new_buffer_previewer {
+    define_preview = function(self, entry, status)
+       -- Execute another command using the highlighted entry
+      return require('telescope.previewers.utils').job_maker(
+          {"terraform", "state", "list", entry.value},
+          self.state.bufnr,
+          {
+            callback = function(bufnr, content)
+              if content ~= nil then
+                require('telescope.previewers.utils').regex_highlighter(bufnr, 'terraform')
+              end
+            end,
+          })
     end
   },
 }:find()
