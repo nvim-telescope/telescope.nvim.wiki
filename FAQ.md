@@ -38,3 +38,8 @@ To checkout the default values of the highlight groups, check out `plugin/telesc
 ```viml
 autocmd! FileType TelescopeResults setlocal nofoldenable
 ```
+
+## Why aren't git pickers working?
+
+Most of the Telescope git pickers will not work properly if you have `color.ui` set to `always` in your git config, as the color codes aren't handled by Telescope.
+We recommend setting `color.ui` to `auto` to avoid these issues.
