@@ -52,7 +52,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-hop.nvim](https://github.com/nvim-telescope/telescope-hop.nvim)               | Navigate, select, and perform actions with motions inspired by hop.nvim    |
 | [scaladex.nvim](https://github.com/softinio/scaladex.nvim)                       | Search & add [scaladex](https://index.scala-lang.org/) for dependencies/libraries for your scala projects!             |
 | [telescope-ctags-outline.nvim](https://github.com/fcying/telescope-ctags-outline.nvim)   | get ctags outline
-| [telescope-command-palette.nvim](https://github.com/LinArcX/telescope-command-palette.nvim)              | Create key-bindings and watch them with telescope.
+| [telescope-command-palette.nvim](https://github.com/LinArcX/telescope-command-palette.nvim)                     | Create key-bindings and watch them with telescope.
 
 ### Extensions that offer Telescope integration for another plugin
 
