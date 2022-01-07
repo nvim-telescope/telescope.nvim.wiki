@@ -53,6 +53,8 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [scaladex.nvim](https://github.com/softinio/scaladex.nvim)                       | Search & add [scaladex](https://index.scala-lang.org/) for dependencies/libraries for your scala projects!             |
 | [telescope-ctags-outline.nvim](https://github.com/fcying/telescope-ctags-outline.nvim)   | get ctags outline
 | [telescope-command-palette.nvim](https://github.com/LinArcX/telescope-command-palette.nvim)                     | Create key-bindings and watch them with telescope
+| [telescope-env.nvim](https://github.com/LinArcX/telescope-env.nvim)                     | watch environment variables with telescope
+
 
 ### Extensions that offer Telescope integration for another plugin
 
@@ -70,7 +72,6 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-vim-bookmarks.nvim](https://github.com/tom-anders/telescope-vim-bookmarks.nvim) | Integration with the [vim-bookmarks](https://github.com/MattesGroeger/vim-bookmarks) plugin |
 | [telescope-tmux.nvim](https://github.com/camgraff/telescope-tmux.nvim)                   | Integration for [tmux](https://github.com/tmux/tmux)                            |
 | [telescope-zoxide](https://github.com/jvgrootveld/telescope-zoxide)                      | Integration with [zoxide](https://github.com/ajeetdsouza/zoxide), a smart directory picker that tracks your usage |
-
 
 ## Extension folder structure
     .
