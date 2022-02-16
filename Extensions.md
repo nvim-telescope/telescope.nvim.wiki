@@ -51,12 +51,11 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-tmuxinator.nvim](https://github.com/danielpieper/telescope-tmuxinator.nvim)   | tmuxinator integration                                                              |
 | [cheatsheet.nvim](https://github.com/sudormrfbin/cheatsheet.nvim)                        | Cheatsheet plugin for neovim with Telescope as UI                              |
 | [telescope-hop.nvim](https://github.com/nvim-telescope/telescope-hop.nvim)               | Navigate, select, and perform actions with motions inspired by hop.nvim    |
-| [scaladex.nvim](https://github.com/softinio/scaladex.nvim)                       | Search & add [scaladex](https://index.scala-lang.org/) for dependencies/libraries for your scala projects!             |
+| [scaladex.nvim](https://github.com/softinio/scaladex.nvim)                               | Search & add [scaladex](https://index.scala-lang.org/) for dependencies/libraries for your scala projects!             |
 | [telescope-ctags-outline.nvim](https://github.com/fcying/telescope-ctags-outline.nvim)   | get ctags outline
 | [telescope-command-palette.nvim](https://github.com/LinArcX/telescope-command-palette.nvim)                     | Create key-bindings and watch them with telescope
 | [telescope-env.nvim](https://github.com/LinArcX/telescope-env.nvim)                     | watch environment variables with telescope
-
-
+| [telescope-terraform-doc.nvim](https://github.com/ANGkeith/telescope-terraform-doc.nvim)| Browse Terraform providers resources          |
 ### Extensions that offer Telescope integration for another plugin
 
 | Extension                                                                                | Description                                                                    |
