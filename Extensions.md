@@ -57,7 +57,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-env.nvim](https://github.com/LinArcX/telescope-env.nvim)                     | watch environment variables with telescope
 | [telescope-terraform-doc.nvim](https://github.com/ANGkeith/telescope-terraform-doc.nvim)| Browse Terraform providers resources          |
 | [telescope-windowizer.nvim](https://github.com/wesleimp/telescope-windowizer.nvim)| Open and edit files in another tmux window and kill the window when exit vim  |
-| [telescope-gradle.nvim](https://github.com/aloussase/telescope-gradle.nvim) | Run Gradle tasks |
+| [telescope-gradle.nvim](https://github.com/aloussase/telescope-gradle.nvim) | run gradle tasks and fetch dependencies from Maven Central |
 ### Extensions that offer Telescope integration for another plugin
 
 | Extension                                                                                | Description                                                                    |
