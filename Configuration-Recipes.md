@@ -3,7 +3,7 @@ A place for the community to share configurations and custom pickers that dont f
 ## Table Of Contents
 - [Mappings](#mappings)
   - [Mapping `<Esc>` to quit in insert mode](#mapping-esc-to-quit-in-insert-mode)
-  - [Mapping `<C-u>` to clear prompt](#mapping-cu-to-clear-prompt)
+  - [Mapping `<C-u>` to clear prompt](#mapping-c-u-to-clear-prompt)
 - [Pickers](#pickers)
   - [Falling back to find_files if git_files can't find a .git directory](#falling-back-to-find_files-if-git_files-cant-find-a-git-directory)
   - [Remove ./ from fd results](#remove--from-fd-results)
