@@ -3,6 +3,7 @@ A place for the community to share configurations and custom pickers that dont f
 ## Table Of Contents
 - [Mappings](#mappings)
   - [Mapping `<Esc>` to quit in insert mode](#mapping-esc-to-quit-in-insert-mode)
+  - [Mapping `<C-u>` to clear prompt](#mapping-cu-to-clear-prompt)
 - [Pickers](#pickers)
   - [Falling back to find_files if git_files can't find a .git directory](#falling-back-to-find_files-if-git_files-cant-find-a-git-directory)
   - [Remove ./ from fd results](#remove--from-fd-results)
@@ -36,6 +37,23 @@ require("telescope").setup{
     mappings = {
       i = {
         ["<esc>"] = actions.close
+      },
+    },
+  }
+}
+```
+
+### Mapping `<C-u>` to clear prompt
+
+If you'd prefer Telescope to clear the prompt on `<C-u>` rather than scroll the previewer add the following to your config:
+
+```lua
+local actions = require("telescope.actions")
+require("telescope").setup{
+  defaults = {
+    mappings = {
+      i = {
+        ["<C-u>"] = false
       },
     },
   }
