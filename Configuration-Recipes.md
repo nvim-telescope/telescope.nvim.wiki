@@ -15,6 +15,7 @@ A place for the community to share configurations and custom pickers that dont f
   - [Enable regex highlighting for certain filetypes](#enable-regex-highlighting-for-certain-filetypes)
   - [Dont preview binaries](#dont-preview-binaries)
 - [Actions](#actions)
+  - [Performing an arbitrary command by extending existing find_files picker](#performing-an-arbitrary-command-by-extending-existing-find_files-picker)
 - [Themes](#themes)
   - [Having two different themes and applying them selectively](#having-two-different-themes-and-applying-them-selectively)
 - [Others](#others)
