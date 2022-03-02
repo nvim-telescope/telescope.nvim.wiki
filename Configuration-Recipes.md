@@ -301,6 +301,31 @@ Credit: @Conni2461
 
 ## Actions
 
+### Performing an arbitrary command by extending existing find_files picker
+
+```lua
+local actions = require "telescope.actions"
+local action_state = require "telescope.actions.state"
+
+local function run_selection(prompt_bufnr, map)
+  actions.select_default:replace(function()
+    actions.close(prompt_bufnr)
+    local selection = action_state.get_selected_entry()
+    vim.cmd([[!git log ]]..selection[1])
+  end)
+  return true
+end
+
+M.git_log = function()
+  -- example for running a command on a file
+  local opts = {
+    attach_mappings = run_selection
+  }
+  require('telescope.builtin').find_files(opts)
+end
+return M
+```
+
 ## Themes
 
 ### Having two different themes and applying them selectively.
