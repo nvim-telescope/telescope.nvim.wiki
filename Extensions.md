@@ -78,6 +78,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-vim-bookmarks.nvim](https://github.com/tom-anders/telescope-vim-bookmarks.nvim) | Integration with the [vim-bookmarks](https://github.com/MattesGroeger/vim-bookmarks) plugin |
 | [telescope-tmux.nvim](https://github.com/camgraff/telescope-tmux.nvim)                   | Integration for [tmux](https://github.com/tmux/tmux)                            |
 | [telescope-zoxide](https://github.com/jvgrootveld/telescope-zoxide)                      | Integration with [zoxide](https://github.com/ajeetdsouza/zoxide), a smart directory picker that tracks your usage |
+| [neorg-telescope](https://github.com/nvim-neorg/neorg-telescope)                         | Integration with [neorg](https://github.com/nvim-neorg/neorg)                     |
 
 ## Extension folder structure
     .
