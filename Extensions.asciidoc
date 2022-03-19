@@ -61,6 +61,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-windowizer.nvim](https://github.com/wesleimp/telescope-windowizer.nvim)| Open and edit files in another tmux window and kill the window when exit vim  |
 | [telescope-gradle.nvim](https://github.com/aloussase/telescope-gradle.nvim) | run gradle tasks and fetch dependencies from Maven Central |
 | [telescope-arglist](https://github.com/jgvw/telescope-arglist.nvim)                      | A Telescope picker for the argument list |
+| [telescope-ag](https://github.com/kelly-lin/telescope-ag)                      | A Telescope picker for Silver Searcher(Ag) similar to that of `fzf.vim` |
 
 ### Extensions that offer Telescope integration for another plugin
 
