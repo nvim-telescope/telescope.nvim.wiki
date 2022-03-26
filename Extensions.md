@@ -62,6 +62,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-gradle.nvim](https://github.com/aloussase/telescope-gradle.nvim) | run gradle tasks and fetch dependencies from Maven Central |
 | [telescope-arglist](https://github.com/jgvw/telescope-arglist.nvim)                      | A Telescope picker for the argument list |
 | [telescope-ag](https://github.com/kelly-lin/telescope-ag)                      | A Telescope picker for Silver Searcher(Ag) similar to that of `fzf.vim` |
+| [telescope-scriptnames.nvim](https://github.com/LinArcX/telescope-scriptnames.nvim)                     | A Telescope extension wrapper around `:scriptnames`
 
 ### Extensions that offer Telescope integration for another plugin
 
