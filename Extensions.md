@@ -64,6 +64,8 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-ag](https://github.com/kelly-lin/telescope-ag)                      | A Telescope picker for Silver Searcher(Ag) similar to that of `fzf.vim` |
 | [telescope-scriptnames.nvim](https://github.com/LinArcX/telescope-scriptnames.nvim)                     | A Telescope extension wrapper around `:scriptnames`
 | [telescope-changes.nvim](https://github.com/LinArcX/telescope-changes.nvim)                     | A Telescope extension wrapper around `:changes`
+| [telescope-gitmoji.nvim](https://github.com/olacin/telescope-gitmoji.nvim)                     | A Telescope integration of [gitmoji](https://gitmoji.dev/).
+| [telescope-cc.nvim](https://github.com/olacin/telescope-cc.nvim)                     | A Telescope integration of [Conventional Commits](https://www.conventionalcommits.org/).
 
 ### Extensions that offer Telescope integration for another plugin
 
