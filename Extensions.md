@@ -66,6 +66,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-changes.nvim](https://github.com/LinArcX/telescope-changes.nvim)                     | A Telescope extension wrapper around `:changes`
 | [telescope-gitmoji.nvim](https://github.com/olacin/telescope-gitmoji.nvim)                     | A Telescope integration of [gitmoji](https://gitmoji.dev/).
 | [telescope-cc.nvim](https://github.com/olacin/telescope-cc.nvim)                     | A Telescope integration of [Conventional Commits](https://www.conventionalcommits.org/).
+| [telescope-ports.nvim](https://github.com/LinArcX/telescope-ports.nvim)                     | Watch open ports on your system with telescope
 
 ### Extensions that offer Telescope integration for another plugin
 
