@@ -17,6 +17,7 @@ A place for the community to share configurations and custom pickers that dont f
   - [Use terminal image viewer to preview images](#use-terminal-image-viewer-to-preview-images)
 - [Actions](#actions)
   - [Performing an arbitrary command by extending existing find_files picker](#performing-an-arbitrary-command-by-extending-existing-find_files-picker)
+  - [Deleting currently opened buffers from builtin.buffers](#deleting-currently-opened-buffers-from-builtinbuffers) 
 - [Themes](#themes)
   - [Having two different themes and applying them selectively](#having-two-different-themes-and-applying-them-selectively)
 - [Others](#others)
@@ -362,6 +363,27 @@ M.git_log = function()
   require('telescope.builtin').find_files(opts)
 end
 return M
+```
+
+### Deleting currently opened buffers from builtin.buffers 
+
+```lua
+local action_state = require "telescope.actions.state"
+
+-- pressing set keybind in normal mode over a buffer will close it.
+-- selecting multiple buffers and then pressing the keybind will close all selected.
+-- you can decide to force files with changes to close.
+
+local close_buffers = function(prompt_bufnr, map)
+  map("n", "<c-b>", function()
+    action_state.get_current_picker(prompt_bufnr):delete_selection(function(sel)
+      vim.api.nvim_buf_delete(sel.bufnr, { force=false, unload=false })
+    end)
+  end)
+  return true
+end
+
+require("telescope.builtin").buffers({ attach_mappings = close_buffers })
 ```
 
 ## Themes
