@@ -45,7 +45,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-tele-tabby.nvim](https://github.com/TC72/telescope-tele-tabby.nvim)           | Tab switcher                                                                   |
 | [telescope-lsp-handlers.nvim](https://github.com/gbrlsnchs/telescope-lsp-handlers.nvim)  | Handlers for built-in LSP commands                                             |
 | [telescope-bookmarks.nvim](https://github.com/dhruvmanila/telescope-bookmarks.nvim)      | Open your browser bookmarks from Neovim using Telescope                        |
-| [telescope-heading.nvim](https://github.com/crispgm/telescope-heading.nvim)              | Switch between Markdown (also ReStructuredText, OrgMode and, AsciiDoc) headings |
+| [telescope-heading.nvim](https://github.com/crispgm/telescope-heading.nvim)              | Switch between document's headings (Markdown, AsciiDoc, rst, org, latex, and Vim Help) |
 | [telescope-emoji.nvim](https://github.com/xiyaowong/telescope-emoji.nvim)                | Find emojis😃                                                                  |
 | [telescope-opds](https://github.com/kolja/telescope-opds)                                | browse opds catalogs                                                           |
 | [goimpl.nvim](https://github.com/edolphin-ydf/goimpl.nvim)                               | generate interface stubs for a type                                            |
