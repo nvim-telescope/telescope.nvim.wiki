@@ -69,6 +69,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-ports.nvim](https://github.com/LinArcX/telescope-ports.nvim)                     | Watch open ports on your system with telescope
 | [telescope-maven-search](https://github.com/aloussase/telescope-maven-search) | Search dependencies in MavenCentral
 | [command_center.nvim](https://github.com/FeiyouG/command_center.nvim)         | A command palette for neovim
+| [yanky.nvim](https://github.com/gbprod/yanky.nvim)                            | Improved Yank and Put functionalities for Neovim
 
 ### Extensions that offer Telescope integration for another plugin
 
