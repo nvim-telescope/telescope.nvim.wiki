@@ -4,6 +4,7 @@ A place for the community to share configurations and custom pickers that dont f
 - [Mappings](#mappings)
   - [Mapping `<Esc>` to quit in insert mode](#mapping-esc-to-quit-in-insert-mode)
   - [Mapping `<C-u>` to clear prompt](#mapping-c-u-to-clear-prompt)
+  - [Mapping `<C-s>/<C-a>` to cycle previewer for git commits to show full message](#mapping-c-sc-a-to-cycle-previewer-for-git-commits-to-show-full-message)
 - [Pickers](#pickers)
   - [Falling back to find_files if git_files can't find a .git directory](#falling-back-to-find_files-if-git_files-cant-find-a-git-directory)
   - [Remove ./ from fd results](#remove--from-fd-results)
@@ -81,6 +82,23 @@ require("telescope").setup{
     },
   }
 }
+```
+### Mapping `<C-s>/<C-a>` to cycle previewer for git commits to show full message
+
+```lua
+local telescope = require("telescope")
+local actions = require("telescope.actions")
+
+telescope.setup({
+	defaults = {
+		mappings = {
+			i = {
+				["<C-s>"] = actions.cycle_previewers_next,
+				["<C-a>"] = actions.cycle_previewers_prev,
+			},
+		},
+	},
+})
 ```
 
 ## Pickers
