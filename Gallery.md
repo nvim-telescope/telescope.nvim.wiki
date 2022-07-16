@@ -58,3 +58,34 @@ end
 -- ex:
 require"telescope.builtin".current_buffer_fuzzy_find(no_preview())
 ```
+
+## Borderless
+
+![图片](https://user-images.githubusercontent.com/42114817/179353034-d105dedf-774a-4b37-8ac9-28bf42a69ffc.png)
+
+```lua
+local TelescopePrompt = {
+    TelescopePromptNormal = {
+        bg = '#2d3149',
+    },
+    TelescopePromptBorder = {
+        bg = '#2d3149',
+    },
+    TelescopePromptTitle = {
+        fg = '#2d3149',
+        bg = '#2d3149',
+    },
+    TelescopePreviewTitle = {
+        fg = '#1F2335',
+        bg = '#1F2335',
+    },
+    TelescopeResultsTitle = {
+        fg = '#1F2335',
+        bg = '#1F2335',
+    },
+}
+for hl, col in pairs(TelescopePrompt) do
+    vim.api.nvim_set_hl(0, hl, col)
+end
+```
+
