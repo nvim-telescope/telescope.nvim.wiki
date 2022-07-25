@@ -70,6 +70,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-maven-search](https://github.com/aloussase/telescope-maven-search) | Search dependencies in MavenCentral
 | [command_center.nvim](https://github.com/FeiyouG/command_center.nvim)         | A command palette for neovim
 | [yanky.nvim](https://github.com/gbprod/yanky.nvim)                            | Improved Yank and Put functionalities for Neovim
+| [vim-p4-files](https://github.com/Badhi/vim-p4-files)                         | List and select files in Perforce repository
 
 ### Extensions that offer Telescope integration for another plugin
 
