@@ -29,8 +29,6 @@
   * [LSP References](#lsp-references)
   * [LSP Document Symbols](#lsp-document-symbols)
   * [LSP Workspace Symbols](#lsp-workspace-symbols)
-  * [LSP Code Actions](#lsp-code-actions)
-  * [LSP Range Code Actions](#lsp-range-code-actions)
   * [LSP Completion](#lsp-completion)
   * [LSP Definitions](#lsp-definitions)
   * [LSP Document Diagnostics](#lsp-document-diagnostics)
@@ -138,12 +136,6 @@ TBD
 
 ## LSP Workspace Symbols
 ![lsp_workspace_symbol](https://raw.githubusercontent.com/tjdevries/media.repo/master/telescope.nvim/showcases/lsp_workspace_symbols.gif)
-
-## LSP Code Actions
-![lsp_code_actions](https://raw.githubusercontent.com/tjdevries/media.repo/master/telescope.nvim/showcases/lsp_code_actions.gif)
-
-## LSP Range Code Actions
-TBD
 
 ## LSP Definitions
 ![lsp_definitions](https://github.com/tjdevries/media.repo/blob/master/telescope.nvim/showcases/lsp_definitions.gif)
