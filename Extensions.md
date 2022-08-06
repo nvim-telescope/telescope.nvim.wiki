@@ -60,7 +60,6 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-terraform-doc.nvim](https://github.com/ANGkeith/telescope-terraform-doc.nvim)| Browse Terraform providers resources          |
 | [telescope-windowizer.nvim](https://github.com/wesleimp/telescope-windowizer.nvim)| Open and edit files in another tmux window and kill the window when exit vim  |
 | [telescope-gradle.nvim](https://github.com/aloussase/telescope-gradle.nvim) | run gradle tasks |
-| [telescope-arglist](https://github.com/jgvw/telescope-arglist.nvim)                      | A Telescope picker for the argument list |
 | [telescope-ag](https://github.com/kelly-lin/telescope-ag)                      | A Telescope picker for Silver Searcher(Ag) similar to that of `fzf.vim` |
 | [telescope-scriptnames.nvim](https://github.com/LinArcX/telescope-scriptnames.nvim)                     | A Telescope extension wrapper around `:scriptnames`
 | [telescope-changes.nvim](https://github.com/LinArcX/telescope-changes.nvim)                     | A Telescope extension wrapper around `:changes`
