@@ -6,6 +6,7 @@ A place for the community to share configurations and custom pickers that dont f
   - [Mapping `<C-u>` to clear prompt](#mapping-c-u-to-clear-prompt)
   - [Mapping `<C-s>/<C-a>` to cycle previewer for git commits to show full message](#mapping-c-sc-a-to-cycle-previewer-for-git-commits-to-show-full-message)
 - [Pickers](#pickers)
+  - [File and text search in hidden files and directories](#file-and-text-search-in-hidden-files-and-directories)
   - [Falling back to find_files if git_files can't find a .git directory](#falling-back-to-find_files-if-git_files-cant-find-a-git-directory)
   - [Remove ./ from fd results](#remove--from-fd-results)
   - [Ripgrep Remove indentation](#ripgrep-remove-indentation)
@@ -103,6 +104,35 @@ telescope.setup({
 ```
 
 ## Pickers
+
+### File and text search in hidden files and directories
+
+```lua
+local telescope = require("telescope")
+local telescopeConfig = require("telescope.config")
+
+-- Clone the default Telescope configuration
+local vimgrep_arguments = { unpack(telescopeConfig.values.vimgrep_arguments) }
+
+-- I want to search in hidden/dot files.
+table.insert(vimgrep_arguments, "--hidden")
+-- I don't want to search in the `.git` directory.
+table.insert(vimgrep_arguments, "--glob")
+table.insert(vimgrep_arguments, "!.git/*")
+
+telescope.setup({
+	defaults = {
+		-- `hidden = true` is not supported in text grep commands.
+		vimgrep_arguments = vimgrep_arguments,
+	},
+	pickers = {
+		find_files = {
+			-- `hidden = true` will still show the inside of `.git/` as it's not `.gitignore`d.
+			find_command = { "rg", "--files", "--hidden", "--glob", "!.git/*" },
+		},
+	},
+})
+```
 
 ### Falling back to find_files if git_files can't find a .git directory
 
