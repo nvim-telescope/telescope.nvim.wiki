@@ -69,7 +69,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [yanky.nvim](https://github.com/gbprod/yanky.nvim)                            | Improved Yank and Put functionalities for Neovim
 | [vim-p4-files](https://github.com/Badhi/vim-p4-files)                         | List and select files in Perforce repository
 | [run-code.nvim](https://github.com/arjunmahishi/run-code.nvim) | Create and manage custom commands you can run while writing code |
-
+| [telescope-everything.nvim](https://github.com/Verf/telescope-everything.nvim) | Everything integration |
 
 ### Extensions that offer Telescope integration for another plugin
 
