@@ -71,6 +71,8 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [vim-p4-files](https://github.com/Badhi/vim-p4-files)                         | List and select files in Perforce repository
 | [run-code.nvim](https://github.com/arjunmahishi/run-code.nvim) | Create and manage custom commands you can run while writing code |
 | [telescope-everything.nvim](https://github.com/Verf/telescope-everything.nvim) | Everything integration |
+| [telescope-recent-files](https://github.com/smartpde/telescope-recent-files) | Picker for recently opened files, including buffers which are not yet saved in `v:oldfiles` |
+
 
 ### Extensions that offer Telescope integration for another plugin
 
