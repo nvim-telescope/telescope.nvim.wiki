@@ -72,6 +72,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [run-code.nvim](https://github.com/arjunmahishi/run-code.nvim) | Create and manage custom commands you can run while writing code |
 | [telescope-everything.nvim](https://github.com/Verf/telescope-everything.nvim) | Everything integration |
 | [telescope-recent-files](https://github.com/smartpde/telescope-recent-files) | Picker for recently opened files, including buffers which are not yet saved in `v:oldfiles` |
+| [easypick.nvim](https://github.com/axkirillov/easypick.nvim) | Create Telescope pickers from arbitrary console commands |
 
 
 ### Extensions that offer Telescope integration for another plugin
