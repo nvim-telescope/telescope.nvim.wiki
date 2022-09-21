@@ -73,7 +73,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-everything.nvim](https://github.com/Verf/telescope-everything.nvim) | Everything integration |
 | [telescope-recent-files](https://github.com/smartpde/telescope-recent-files) | Picker for recently opened files, including buffers which are not yet saved in `v:oldfiles` |
 | [easypick.nvim](https://github.com/axkirillov/easypick.nvim) | Create Telescope pickers from arbitrary console commands |
-
+| [telescope-file-browser.nvim](https://github.com/nvim-telescope/telescope-file-browser.nvim) | A file browser extension supporting synchronized creation, deletion, renaming, and moving of files and folders |
 
 ### Extensions that offer Telescope integration for another plugin
 
