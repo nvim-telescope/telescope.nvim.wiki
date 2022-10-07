@@ -34,6 +34,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-code-fence.nvim](https://github.com/chip/telescope-code-fence.nvim)         | Fetch Markdown Code Fences from Github                                                    |
 | [telescope-software-licenses.nvim](https://github.com/chip/telescope-software-licenses.nvim)         | View and paste common software licenses into your project                                                    |
 | [telescope-github.nvim](https://github.com/nvim-telescope/telescope-github.nvim)         | Integration with github cli                                                    |
+|[telescope-tabs](https://github.com/LukasPietzschmann/telescope-tabs)             | Fly through your tabs in neovim ✈️ |
 | [telescope-media-files.nvim](https://github.com/nvim-telescope/telescope-media-files.nvim) | Preview images, pdf, epub, video, and fonts from Neovim using Telescope      |
 | [telescope-fzf-writer.nvim](https://github.com/nvim-telescope/telescope-fzf-writer.nvim) | Incorporating some fzf concepts with plenary jobs and Telescope                |
 | [telescope-symbols.nvim](https://github.com/nvim-telescope/telescope-symbols.nvim)       | Picking symbols and insert them at point                                       |
