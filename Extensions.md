@@ -78,6 +78,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-file-browser.nvim](https://github.com/nvim-telescope/telescope-file-browser.nvim) | A file browser extension supporting synchronized creation, deletion, renaming, and moving of files and folders |
 | [telescope-alternate](https://github.com/otavioschwanck/telescope-alternate.nvim) | Alternate between common files using pre-defined regexp. Just map the patterns and starting navigating between files that are related. |
 | [scout](https://github.com/aloussase/scout.git) | Browse packages on Hackage and open their haddock in your browser. | 
+| [telescope-manix](https://github.com/MrcJkb/telescope-manix)                       | Search Nix documentation using [Manix](https://github.com/mlvzk/manix) and Telescope.             |
 
 ### Extensions that offer Telescope integration for another plugin
 
