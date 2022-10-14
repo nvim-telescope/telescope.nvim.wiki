@@ -79,7 +79,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-alternate](https://github.com/otavioschwanck/telescope-alternate.nvim) | Alternate between common files using pre-defined regexp. Just map the patterns and starting navigating between files that are related. |
 | [scout](https://github.com/aloussase/scout.git) | Browse packages on Hackage and open their haddock in your browser. | 
 | [telescope-manix](https://github.com/MrcJkb/telescope-manix)                       | Search Nix documentation using [Manix](https://github.com/mlvzk/manix) and Telescope.             |
-
+| [telescope-color-names.nvim](https://github.com/nat-418/telescope-color-names.nvim) | Picker for X11 / web color names. |
 ### Extensions that offer Telescope integration for another plugin
 
 | Extension                                                                                | Description                                                                    |
