@@ -80,6 +80,9 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [scout](https://github.com/aloussase/scout.git) | Browse packages on Hackage and open their haddock in your browser. | 
 | [telescope-manix](https://github.com/MrcJkb/telescope-manix)                       | Search Nix documentation using [Manix](https://github.com/mlvzk/manix) and Telescope.             |
 | [telescope-color-names.nvim](https://github.com/nat-418/telescope-color-names.nvim) | Picker for X11 / web color names. |
+| [lsp-toggle.nvim](https://github.com/adoyle-h/lsp-toggle.nvim) | Disable/Enable LSP clients for buffers. |
+
+
 ### Extensions that offer Telescope integration for another plugin
 
 | Extension                                                                                | Description                                                                    |
