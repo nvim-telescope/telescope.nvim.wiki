@@ -82,7 +82,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-color-names.nvim](https://github.com/nat-418/telescope-color-names.nvim) | Picker for X11 / web color names. |
 | [lsp-toggle.nvim](https://github.com/adoyle-h/lsp-toggle.nvim) | Disable/Enable LSP clients for buffers. |
 | [dir-telescope.nvim](https://github.com/princejoogie/dir-telescope.nvim) | Perform telescope functions in selected directories |
-
+| [haskell-tools.nvim](https://github.com/MrcJkb/haskell-tools.nvim#hoogle-search-for-signature) | Hoogle search for the type signature of the value under the cursor |
 
 ### Extensions that offer Telescope integration for another plugin
 
