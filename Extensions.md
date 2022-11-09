@@ -76,6 +76,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-recent-files](https://github.com/smartpde/telescope-recent-files) | Picker for recently opened files, including buffers which are not yet saved in `v:oldfiles` |
 | [easypick.nvim](https://github.com/axkirillov/easypick.nvim) | Create Telescope pickers from arbitrary console commands |
 | [telescope-extension-maker.nvim](https://github.com/adoyle-h/telescope-extension-maker.nvim) | Easy to make a telescope extension |
+| [ad-telescope-extensions.nvim](https://github.com/adoyle-h/ad-telescope-extensions.nvim) | A set of telescope extensions, which build on telescope-extension-maker |
 | [telescope-file-browser.nvim](https://github.com/nvim-telescope/telescope-file-browser.nvim) | A file browser extension supporting synchronized creation, deletion, renaming, and moving of files and folders |
 | [telescope-alternate](https://github.com/otavioschwanck/telescope-alternate.nvim) | Alternate between common files using pre-defined regexp. Just map the patterns and starting navigating between files that are related. |
 | [scout](https://github.com/aloussase/scout.git) | Browse packages on Hackage and open their haddock in your browser. | 
