@@ -86,6 +86,8 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [dir-telescope.nvim](https://github.com/princejoogie/dir-telescope.nvim) | Perform telescope functions in selected directories |
 | [haskell-tools.nvim](https://github.com/MrcJkb/haskell-tools.nvim#hoogle-search-for-signature) | Hoogle search for the type signature of the value under the cursor |
 | [telescope-menu.nvim](https://github.com/octarect/telescope-menu.nvim)                   | Add a custom menu that executes a command        |
+| [tailiscope-nvim](https://github.com/danielvolchek/tailiscope-nvim)                   | Open Tailwind docs in browser from Telescope picker        |
+
 
 
 ### Extensions that offer Telescope integration for another plugin
