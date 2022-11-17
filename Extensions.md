@@ -27,6 +27,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 
 | Extension                                                                                | Description                                                                    |
 |------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| [telescope-http.nvim](https://github.com/barrett-ruth/telescope-http.nvim)               | Quickly investigate HTTP status codes
 | [telescope-frecency.nvim](https://github.com/nvim-telescope/telescope-frecency.nvim)     | A "smart" picker using [Frecency Algorithm](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/Places/Frecency_algorithm) that can learn from your habit |
 |[telescope-session.nvim](https://github.com/HUAHUAI23/telescope-session.nvim)             | A "xray23" picker to help you manage your vim sessions |
 | [octo.nvim](https://github.com/pwntester/octo.nvim)                                      | Edit and review GitHub issues and pull requests from the comfort of your favorite editor with telescope integration |
