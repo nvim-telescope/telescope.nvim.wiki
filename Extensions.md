@@ -30,7 +30,6 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-http.nvim](https://github.com/barrett-ruth/telescope-http.nvim)               | Quickly investigate HTTP status codes
 | [telescope-frecency.nvim](https://github.com/nvim-telescope/telescope-frecency.nvim)     | A "smart" picker using [Frecency Algorithm](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/Places/Frecency_algorithm) that can learn from your habit |
 | [telescope-session.nvim](https://github.com/HUAHUAI23/telescope-session.nvim)            | A "xray23" picker to help you manage your vim sessions |
-| [telescope-dapzzzz](https://github.com/HUAHUAI23/telescope-dapzzzz)                      | facilitate dap to load vscode adapter configure file or user custom configuration file  |
 | [octo.nvim](https://github.com/pwntester/octo.nvim)                                      | Edit and review GitHub issues and pull requests from the comfort of your favorite editor with telescope integration |
 | [telescope-project.nvim](https://github.com/nvim-telescope/telescope-project.nvim)       | Switch between projects                                                        |
 | [telescope-code-fence.nvim](https://github.com/chip/telescope-code-fence.nvim)         | Fetch Markdown Code Fences from Github                                                    |
@@ -97,6 +96,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | Extension                                                                                | Description                                                                    |
 |------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
 | [telescope-dap.nvim](https://github.com/nvim-telescope/telescope-dap.nvim)               | [`nvim-dap`](https://github.com/mfussenegger/nvim-dap) integration             |
+| [telescope-dapzzzz](https://github.com/HUAHUAI23/telescope-dapzzzz)                      | facilitate dap to load vscode adapter configure file or user custom configuration file  |
 | [telescope-packer.nvim](https://github.com/nvim-telescope/telescope-packer.nvim)         | A Telescope extension that provides extra functionality for Packer.nvim        |
 | [telescope-vimspector.nvim](https://github.com/nvim-telescope/telescope-vimspector.nvim) | Integration for [vimspector](https://github.com/puremourning/vimspector)       |
 | [telescope-asynctasks.nvim](https://github.com/GustavoKatel/telescope-asynctasks.nvim)   | Integration for [asynctasks](https://github.com/skywind3000/asynctasks.vim)    |
