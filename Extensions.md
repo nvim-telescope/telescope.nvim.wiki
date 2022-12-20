@@ -88,7 +88,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [haskell-tools.nvim](https://github.com/MrcJkb/haskell-tools.nvim#hoogle-search-for-signature) | Hoogle search for the type signature of the value under the cursor |
 | [telescope-menu.nvim](https://github.com/octarect/telescope-menu.nvim)                   | Add a custom menu that executes a command        |
 | [tailiscope.nvim](https://github.com/danielvolchek/tailiscope.nvim)                   | TailwindCSS cheatsheet within Telescope        |
-
+| [telescope-undo.nvim](https://github.com/debugloop/telescope-undo.nvim)                   | Visualize and search all changes in your undo tree |
 
 
 ### Extensions that offer Telescope integration for another plugin
