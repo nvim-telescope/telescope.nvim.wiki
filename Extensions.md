@@ -89,6 +89,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-menu.nvim](https://github.com/octarect/telescope-menu.nvim)                   | Add a custom menu that executes a command        |
 | [tailiscope.nvim](https://github.com/danielvolchek/tailiscope.nvim)                   | TailwindCSS cheatsheet within Telescope        |
 | [telescope-undo.nvim](https://github.com/debugloop/telescope-undo.nvim)                   | Visualize and search all changes in your undo tree |
+| [telescope-monorepos.nvim](https://github.com/rishabhjain9191/telescope-monorepos)           | A telescope extension for fuzzy searching packages in a monorepo(rush) and navigating to its folder               |
 
 
 ### Extensions that offer Telescope integration for another plugin
@@ -110,6 +111,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-zoxide](https://github.com/jvgrootveld/telescope-zoxide)                      | Integration with [zoxide](https://github.com/ajeetdsouza/zoxide), a smart directory picker that tracks your usage |
 | [neorg-telescope](https://github.com/nvim-neorg/neorg-telescope)                         | Integration with [neorg](https://github.com/nvim-neorg/neorg)                     |
 | [telescope-luasnip.nvim](https://github.com/benfowler/telescope-luasnip.nvim)           | Integration for [LuaSnip](https://github.com/L3MON4D3/LuaSnip)               |
+
 
 ## Extension folder structure
     .
