@@ -111,7 +111,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-zoxide](https://github.com/jvgrootveld/telescope-zoxide)                      | Integration with [zoxide](https://github.com/ajeetdsouza/zoxide), a smart directory picker that tracks your usage |
 | [neorg-telescope](https://github.com/nvim-neorg/neorg-telescope)                         | Integration with [neorg](https://github.com/nvim-neorg/neorg)                     |
 | [telescope-luasnip.nvim](https://github.com/benfowler/telescope-luasnip.nvim)           | Integration for [LuaSnip](https://github.com/L3MON4D3/LuaSnip)               |
-
+| [telescope-git-diffs.nvim](https://github.com/paopaol/telescope-git-diffs.nvim)           | Integration for [diffview.nvim](https://github.com/sindrets/diffview.nvim)     
 
 ## Extension folder structure
     .
