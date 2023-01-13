@@ -35,7 +35,6 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-code-fence.nvim](https://github.com/chip/telescope-code-fence.nvim)         | Fetch Markdown Code Fences from Github                                                    |
 | [telescope-software-licenses.nvim](https://github.com/chip/telescope-software-licenses.nvim)         | View and paste common software licenses into your project                                                    |
 | [telescope-github.nvim](https://github.com/nvim-telescope/telescope-github.nvim)         | Integration with github cli                                                    |
-|[telescope-tabs](https://github.com/LukasPietzschmann/telescope-tabs)             | Fly through your tabs in neovim ✈️ |
 | [telescope-media-files.nvim](https://github.com/nvim-telescope/telescope-media-files.nvim) | Preview images, pdf, epub, video, and fonts from Neovim using Telescope      |
 | [telescope-fzf-writer.nvim](https://github.com/nvim-telescope/telescope-fzf-writer.nvim) | Incorporating some fzf concepts with plenary jobs and Telescope                |
 | [telescope-symbols.nvim](https://github.com/nvim-telescope/telescope-symbols.nvim)       | Picking symbols and insert them at point                                       |
@@ -81,6 +80,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-file-browser.nvim](https://github.com/nvim-telescope/telescope-file-browser.nvim) | A file browser extension supporting synchronized creation, deletion, renaming, and moving of files and folders |
 | [telescope-alternate](https://github.com/otavioschwanck/telescope-alternate.nvim) | Alternate between common files using pre-defined regexp. Just map the patterns and starting navigating between files that are related. |
 | [scout](https://github.com/aloussase/scout.git) | Browse packages on Hackage and open their haddock in your browser. | 
+|[telescope-tabs](https://github.com/LukasPietzschmann/telescope-tabs)             | Fly through your tabs in neovim ✈️ |
 | [telescope-manix](https://github.com/MrcJkb/telescope-manix)                       | Search Nix documentation using [Manix](https://github.com/mlvzk/manix) and Telescope.             |
 | [telescope-color-names.nvim](https://github.com/nat-418/telescope-color-names.nvim) | Picker for X11 / web color names. |
 | [lsp-toggle.nvim](https://github.com/adoyle-h/lsp-toggle.nvim) | Disable/Enable LSP clients for buffers. |
