@@ -379,7 +379,7 @@ require("telescope").setup {
             {
               'catimg', filepath  -- Terminal image viewer command
             }, 
-            {on_stdout=send_output, stdout_buffered=true})
+            {on_stdout=send_output, stdout_buffered=true, pty=true})
         else
           require("telescope.previewers.utils").set_preview_message(bufnr, opts.winid, "Binary cannot be previewed")
         end
