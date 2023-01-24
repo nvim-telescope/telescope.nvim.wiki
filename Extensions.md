@@ -91,7 +91,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-undo.nvim](https://github.com/debugloop/telescope-undo.nvim)                   | Visualize and search all changes in your undo tree |
 | [telescope-monorepos.nvim](https://github.com/rishabhjain9191/telescope-monorepos)           | A telescope extension for fuzzy searching packages in a monorepo(rush) and navigating to its folder               |
 | [adjacent.nvim](https://github.com/MaximilianLloyd/adjacent.nvim)           | A telescope extension for finding files in the same directory as the current buffer
-
+| [telescope-all-recent](https://github.comprochri/telescope-all-recent.nvim) | (F)recency sorting for all Telescope pickers. |
 
 ### Extensions that offer Telescope integration for another plugin
 
