@@ -27,6 +27,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 
 | Extension                                                                                | Description                                                                    |
 |------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| [telescope-all-recent](https://github.comprochri/telescope-all-recent.nvim) | (F)recency sorting for all Telescope pickers. |
 | [telescope-http.nvim](https://github.com/barrett-ruth/telescope-http.nvim)               | Quickly investigate HTTP status codes
 | [telescope-frecency.nvim](https://github.com/nvim-telescope/telescope-frecency.nvim)     | A "smart" picker using [Frecency Algorithm](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/Places/Frecency_algorithm) that can learn from your habit |
 | [telescope-session.nvim](https://github.com/HUAHUAI23/telescope-session.nvim)            | A "xray23" picker to help you manage your vim sessions |
@@ -91,7 +92,6 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-undo.nvim](https://github.com/debugloop/telescope-undo.nvim)                   | Visualize and search all changes in your undo tree |
 | [telescope-monorepos.nvim](https://github.com/rishabhjain9191/telescope-monorepos)           | A telescope extension for fuzzy searching packages in a monorepo(rush) and navigating to its folder               |
 | [adjacent.nvim](https://github.com/MaximilianLloyd/adjacent.nvim)           | A telescope extension for finding files in the same directory as the current buffer
-| [telescope-all-recent](https://github.comprochri/telescope-all-recent.nvim) | (F)recency sorting for all Telescope pickers. |
 
 ### Extensions that offer Telescope integration for another plugin
 
