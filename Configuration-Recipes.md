@@ -259,7 +259,7 @@ function live_grep_from_project_git_root()
 end
 ```
 
-Credits to [@wesbragagt]()
+Credits to @wesbragagt
 
 ## Previewers
 
