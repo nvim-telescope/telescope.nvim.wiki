@@ -19,7 +19,8 @@ A place for the community to share configurations and custom pickers that dont f
   - [Dont preview binaries](#dont-preview-binaries)
   - [Use terminal image viewer to preview images](#use-terminal-image-viewer-to-preview-images)
 - [Actions](#actions)
-  - [Performing an arbitrary command by extending existing find_files picker](#performing-an-arbitrary-command-by-extending-existing-find_files-picker) 
+  - [Performing an arbitrary command by extending existing find_files picker](#performing-an-arbitrary-command-by-extending-existing-find_files-picker)
+  - [Using nvim-window-picker to choose a target window when opening a file from any picker](#using-nvim-window-picker-to-choose-a-target-window-when-opening-a-file-from-any-picker)
 - [Themes](#themes)
   - [Having two different themes and applying them selectively](#having-two-different-themes-and-applying-them-selectively)
 - [Others](#others)
@@ -445,6 +446,34 @@ M.git_log = function()
   require('telescope.builtin').find_files(opts)
 end
 return M
+```
+
+### Using [nvim-window-picker](https://github.com/s1n7ax/nvim-window-picker) to choose a target window when opening a file from any picker.
+
+```lua
+require('telescope').setup({
+  defaults = {
+    mappings = {
+      i = {
+        ['<C-g>'] = function(prompt_bufnr)
+          -- Use nvim-window-picker to choose the window by dynamically attaching a function
+          local action_set = require('telescope.actions.set')
+          local action_state = require('telescope.actions.state')
+
+          local picker = action_state.get_current_picker(prompt_bufnr)
+          picker.get_selection_window = function(picker, entry)
+            local picked_window_id = require('window-picker').pick_window() or vim.api.nvim_get_current_win()
+            -- Unbind after using so next instance of the picker acts normally
+            picker.get_selection_window = nil
+            return picked_window_id
+          end
+
+          return action_set.edit(prompt_bufnr, 'edit')
+        end,
+      },
+    }
+  }
+}
 ```
 
 ## Themes
