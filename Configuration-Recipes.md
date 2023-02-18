@@ -4,6 +4,7 @@ A place for the community to share configurations and custom pickers that dont f
 - [Mappings](#mappings)
   - [Mapping `<Esc>` to quit in insert mode](#mapping-esc-to-quit-in-insert-mode)
   - [Mapping `<C-u>` to clear prompt](#mapping-c-u-to-clear-prompt)
+  - [Mapping `<c-d>` to delete buffer](#mapping-c-d-to-delete-buffer)
   - [Mapping `<C-s>/<C-a>` to cycle previewer for git commits to show full message](#mapping-c-sc-a-to-cycle-previewer-for-git-commits-to-show-full-message)
 - [Pickers](#pickers)
   - [File and text search in hidden files and directories](#file-and-text-search-in-hidden-files-and-directories)
