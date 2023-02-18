@@ -67,6 +67,26 @@ require("telescope").setup{
 }
 ```
 
+### Mapping `<c-d>` to delete buffer
+
+If you would like to delete a buffer from picker without closing telescope.
+For more information, you can check [Pull Request #828](https://github.com/nvim-telescope/telescope.nvim/pull/828).
+
+```lua
+local actions = require "telescope.actions"
+require("telescope").setup {
+  pickers = {
+    buffers = {
+      mappings = {
+        i = {
+          ["<c-d>"] = actions.delete_buffer + actions.move_to_top,
+        }
+      }
+    }
+  }
+}
+```
+
 ### Add mapping to toggle the preview
 
 If you want to add a mapping to toggle the previewer (when applicable), you can map it using the `toggle_preview` action.
