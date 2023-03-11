@@ -47,7 +47,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope_hoogle](https://github.com/luc-tielen/telescope_hoogle)                       | Live search Haskell functions and docs using Hoogle and Telescope!             |
 | [telescope-tele-tabby.nvim](https://github.com/TC72/telescope-tele-tabby.nvim)           | Tab switcher                                                                   |
 | [telescope-lsp-handlers.nvim](https://github.com/gbrlsnchs/telescope-lsp-handlers.nvim)  | Handlers for built-in LSP commands                                             |
-| [telescope-bookmarks.nvim](https://github.com/dhruvmanila/telescope-bookmarks.nvim)      | Open your browser bookmarks from Neovim using Telescope                        |
+| [browser-bookmarks.nvim](https://github.com/dhruvmanila/browser-bookmarks.nvim)      | Open your browser bookmarks from Neovim using Telescope                        |
 | [telescope-heading.nvim](https://github.com/crispgm/telescope-heading.nvim)              | Switch between document's headings (Markdown, AsciiDoc, rst, org, latex, and Vim Help) |
 | [telescope-emoji.nvim](https://github.com/xiyaowong/telescope-emoji.nvim)                | Find emojis😃                                                                  |
 | [telescope-glyph.nvim](https://github.com/ghassan0/telescope-glyph.nvim)                 | Find font glyphs                                                                  |
