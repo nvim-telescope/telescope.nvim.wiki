@@ -13,7 +13,7 @@ A place for the community to share configurations and custom pickers that dont f
   - [Ripgrep Remove indentation](#ripgrep-remove-indentation)
   - [change directory](#change-directory)
   - [Live grep from project git root with fallback](#live-grep-from-project-git-root-with-fallback)
-  - [Find files from project git root with fallback](#find_files_from_project_git_root)
+  - [Find files from project git root with fallback](#find-files-from-project-git-root-with-fallback)
 - [Previewer](#previewers)
   - [Disable highlighting for certain files](#disable-highlighting-for-certain-files)
   - [Ignore files bigger than a threshold](#ignore-files-bigger-than-a-threshold)
