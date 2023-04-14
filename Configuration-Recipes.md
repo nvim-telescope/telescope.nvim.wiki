@@ -308,7 +308,7 @@ function vim.find_files_from_project_git_root()
 end
 ```
 
-Credits to @wesbragagt for most of the code from `Live grep from project git root with fallback`
+Credits to @wesbragagt for most of the code from [Live grep from project git root with fallback](#live-grep-from-project-git-root-with-fallback).
 
 ## Previewers
 
