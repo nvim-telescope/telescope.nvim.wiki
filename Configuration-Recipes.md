@@ -286,7 +286,7 @@ Credits to @wesbragagt
 
 ### Find files from project git root with fallback
 
-This function is basically `require("telescope.builtin").find_files()` combined with `require("telescope.builtin").git_files()`. The appeal of this function over the default `require("telescope.builtin").find_files()` is that you can find files that are not tracked by git and find files regardless of your current directory as long as you're in the project directory.
+This function is basically `find_files()` combined with `git_files()`. The appeal of this function over the default `find_files()` is that you can find files that are not tracked by git. Also, `find_files()` only finds files in the current directory but this function finds files regardless of your current directory as long as you're in the project directory.
 
 ```lua
 function vim.find_files_from_project_git_root()
