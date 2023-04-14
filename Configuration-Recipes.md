@@ -13,6 +13,7 @@ A place for the community to share configurations and custom pickers that dont f
   - [Ripgrep Remove indentation](#ripgrep-remove-indentation)
   - [change directory](#change-directory)
   - [Live grep from project git root with fallback](#live-grep-from-project-git-root-with-fallback)
+  - [Find files from project git root with fallback](#find_files_from_project_git_root)
 - [Previewer](#previewers)
   - [Disable highlighting for certain files](#disable-highlighting-for-certain-files)
   - [Ignore files bigger than a threshold](#ignore-files-bigger-than-a-threshold)
@@ -282,6 +283,32 @@ end
 ```
 
 Credits to @wesbragagt
+
+### Find files from project git root with fallback
+
+This function is basically `require("telescope.builtin").find_files()` combined with `require("telescope.builtin").git_files()`. The appeal of this function over the default `require("telescope.builtin").find_files()` is that you can find files that are not tracked by git and find files regardless of your current directory as long as you're in the project directory.
+
+```lua
+function vim.find_files_from_project_git_root()
+  local function is_git_repo()
+    vim.fn.system("git rev-parse --is-inside-work-tree")
+    return vim.v.shell_error == 0
+  end
+  local function get_git_root()
+    local dot_git_path = vim.fn.finddir(".git", ".;")
+    return vim.fn.fnamemodify(dot_git_path, ":h")
+  end
+  local opts = {}
+  if is_git_repo() then
+    opts = {
+      cwd = get_git_root(),
+    }
+  end
+  require("telescope.builtin").find_files(opts)
+end
+```
+
+Credits to @wesbragagt for most of the code from `Live grep from project git root with fallback`
 
 ## Previewers
 
