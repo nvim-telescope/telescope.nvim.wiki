@@ -95,6 +95,8 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [adjacent.nvim](https://github.com/MaximilianLloyd/adjacent.nvim)           | A telescope extension for finding files in the same directory as the current buffer
 | [telescope-search-dir-picker.nvim](https://github.com/smilovanovic/telescope-search-dir-picker.nvim)           | A Telescope extension for picking the search directory before `live_grep`
 | [telescope-filelinks.nvim](https://github.com/PhilippFeO/telescope-filelinks.nvim)           | Add file links to your wiki, the `README.md` or any other file using telescope. 
+| [telescope-docker.nvim](https://github.com/lpoto/telescope-docker.nvim)           | Manage docker containers, images and compose files from a telescope prompt.
+| [telescope-tasks.nvim](https://github.com/lpoto/telescope-tasks.nvim)           | Run and preview the definitions and outputs of custom or auto-generated tasks from a telescope prompt.
 
 ### Extensions that offer Telescope integration for another plugin
 
