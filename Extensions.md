@@ -56,7 +56,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [goimpl.nvim](https://github.com/edolphin-ydf/goimpl.nvim)                               | generate interface stubs for a type                                            |
 | [nvim-neoclip.lua](https://github.com/AckslD/nvim-neoclip.lua)                           | clipboard manager                                                              |
 | [telescope-tmuxinator.nvim](https://github.com/danielpieper/telescope-tmuxinator.nvim)   | tmuxinator integration                                                              |
-| [cheatsheet.nvim](https://github.com/sudormrfbin/cheatsheet.nvim)                        | Cheatsheet plugin for neovim with Telescope as UI                              |
+| [cheatsheet.nvim](https://github.com/doctorfree/cheatsheet.nvim)                        | Cheatsheet plugin for neovim with Telescope as UI, actively maintained fork of [the original plugin](https://github.com/sudormrfbin/cheatsheet.nvim)                              |
 | [telescope-hop.nvim](https://github.com/nvim-telescope/telescope-hop.nvim)               | Navigate, select, and perform actions with motions inspired by hop.nvim    |
 | [scaladex.nvim](https://github.com/softinio/scaladex.nvim)                               | Search & add [scaladex](https://index.scala-lang.org/) for dependencies/libraries for your scala projects!             |
 | [telescope-ctags-outline.nvim](https://github.com/fcying/telescope-ctags-outline.nvim)   | get ctags outline
