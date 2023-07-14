@@ -61,7 +61,6 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [scaladex.nvim](https://github.com/softinio/scaladex.nvim)                               | Search & add [scaladex](https://index.scala-lang.org/) for dependencies/libraries for your scala projects!             |
 | [telescope-ctags-outline.nvim](https://github.com/fcying/telescope-ctags-outline.nvim)   | get ctags outline
 | [telescope-command-palette.nvim](https://github.com/LinArcX/telescope-command-palette.nvim)                     | Create key-bindings and watch them with telescope
-| [telescope-env.nvim](https://github.com/LinArcX/telescope-env.nvim)                     | watch environment variables with telescope
 | [telescope-terraform-doc.nvim](https://github.com/ANGkeith/telescope-terraform-doc.nvim)| Browse Terraform providers resources          |
 | [telescope-windowizer.nvim](https://github.com/wesleimp/telescope-windowizer.nvim)| Open and edit files in another tmux window and kill the window when exit vim  |
 | [telescope-ag](https://github.com/kelly-lin/telescope-ag)                      | A Telescope picker for Silver Searcher(Ag) similar to that of `fzf.vim` |
