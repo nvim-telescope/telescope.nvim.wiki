@@ -366,8 +366,6 @@ require("telescope").setup {
 }
 ```
 
-Credit: @Conni2461
-
 ### Enable regex highlighting for certain filetypes
 
 ```lua
