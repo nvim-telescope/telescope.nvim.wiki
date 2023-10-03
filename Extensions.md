@@ -98,6 +98,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-docker.nvim](https://github.com/lpoto/telescope-docker.nvim)           | Manage docker containers, images and compose files from a telescope prompt.
 | [telescope-tasks.nvim](https://github.com/lpoto/telescope-tasks.nvim)           | Run and preview the definitions and outputs of custom or auto-generated tasks from a telescope prompt.
 | [telescope-import.nvim](https://github.com/piersolenski/telescope-import.nvim)           | Import modules faster based on import patterns you've already used elsewhere in your project.
+| [telescope-texsuite](https://github.com/cagve/telescope-texsuite) | Telescope menus for latex.
 
 ### Extensions that offer Telescope integration for another plugin
 
