@@ -14,6 +14,7 @@ A place for the community to share configurations and custom pickers that dont f
   - [change directory](#change-directory)
   - [Live grep from project git root with fallback](#live-grep-from-project-git-root-with-fallback)
   - [Find files from project git root with fallback](#find-files-from-project-git-root-with-fallback)
+  - [Find sibling files of current file](#find-sibling-files-of-current-file)
 - [Previewer](#previewers)
   - [Disable highlighting for certain files](#disable-highlighting-for-certain-files)
   - [Ignore files bigger than a threshold](#ignore-files-bigger-than-a-threshold)
@@ -319,6 +320,14 @@ end
 ```
 
 Credits to @wesbragagt for most of the code from [Live grep from project git root with fallback](#live-grep-from-project-git-root-with-fallback).
+
+### Find sibling files of current file
+
+This function is basically `find_files()` but only for the directory containing the file you're currently editing. So you don't have to open up `:Explore`, tree, or anything else to browse next to the current file.
+
+```lua
+vim.keymap.set('n', '<leader>.', function() builtin.find_files({ cwd = vim.fn.expand('%:p:h') }) end)
+```
 
 ## Previewers
 
