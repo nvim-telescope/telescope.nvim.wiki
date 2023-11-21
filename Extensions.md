@@ -121,6 +121,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-luasnip.nvim](https://github.com/benfowler/telescope-luasnip.nvim)           | Integration for [LuaSnip](https://github.com/L3MON4D3/LuaSnip)               |
 | [telescope-git-diffs.nvim](https://github.com/paopaol/telescope-git-diffs.nvim)         | Integration for [diffview.nvim](https://github.com/sindrets/diffview.nvim)   |
 | [telescope-lazy.nvim](https://github.com/tsakirist/telescope-lazy.nvim)                 | Integration for [Lazy.nvim](https://github.com/folke/lazy.nvim), provides handy functionality about installed plugins                   |
+| [toggleterm-manager.nvim](https://github.com/ryanmsnyder/toggleterm-manager.nvim)                 | Customizable Telescope extension to manage [toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim) terminal buffers                    |
 
 ## Extension folder structure
     .
