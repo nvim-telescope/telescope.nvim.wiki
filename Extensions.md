@@ -123,6 +123,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-git-diffs.nvim](https://github.com/paopaol/telescope-git-diffs.nvim)         | Integration for [diffview.nvim](https://github.com/sindrets/diffview.nvim)   |
 | [telescope-lazy.nvim](https://github.com/tsakirist/telescope-lazy.nvim)                 | Integration for [Lazy.nvim](https://github.com/folke/lazy.nvim), provides handy functionality about installed plugins                   |
 | [toggleterm-manager.nvim](https://github.com/ryanmsnyder/toggleterm-manager.nvim)                 | Customizable Telescope extension to manage [toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim) terminal buffers                    |
+| [telescope-gpt.nvim](https://github.com/HPRIOR/telescope-gpt)                 | Integration for [chatGPT.nvim](https://github.com/jackMort/ChatGPT.nvim)                   |
 
 ## Extension folder structure
     .
