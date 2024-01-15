@@ -104,6 +104,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-git-submodules.nvim](https://github.com/agoodshort/telescope-git-submodules.nvim)         | List and preview your project's git submodules. Interact with them with your favourite git TUI.                                                             |
 | [telescope-cmdline.nvim](https://github.com/jonarrien/telescope-cmdline.nvim)                        | Telescope extension to use command line in a floating window, rather than in bottom-left corner. |
 | [telescope-git-conflicts](https://github.com/Snikimonkd/telescope-git-conflicts.nvim)                | Telescope git conflicts picker. |
+| [telescope-rails.nvim](https://github.com/sato-s/telescope-rails.nvim)                | Navigate Rails app easily. |
 
 ### Extensions that offer Telescope integration for another plugin
 
