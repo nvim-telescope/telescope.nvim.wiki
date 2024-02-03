@@ -107,7 +107,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-git-conflicts](https://github.com/Snikimonkd/telescope-git-conflicts.nvim)                | Telescope git conflicts picker. |
 | [telescope-rails.nvim](https://github.com/sato-s/telescope-rails.nvim)                | Navigate Rails app easily. |
 | [telescope-helpgrep.nvim](https://github.com/catgoose/telescope-helpgrep.nvim)                | Use helpgrep to grep through help files. |
-
+| [cscope-picker](https://github.com/sgruszka/cscope-picker)                | Simple picker for cscope references. |
 ### Extensions that offer Telescope integration for another plugin
 
 | Extension                                                                                  | Description                                                                                                               |
