@@ -576,6 +576,17 @@ This function is basically `find_files()` but only for the directory containing 
 vim.keymap.set('n', '<leader>.', function() builtin.find_files({ cwd = vim.fn.expand('%:p:h') }) end)
 ```
 
+### Find files by Ag
+
+telescope.setup({
+  pickers = {
+    find_files = {
+      find_command = {"ag", "--silent", "--nocolor", "--follow", "-g", "", "--literal", "--hidden","--ignore", ".git "},
+    },
+  },
+
+})
+
 ## Previewers
 
 ### Disable highlighting for certain files
