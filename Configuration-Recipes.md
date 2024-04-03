@@ -18,6 +18,7 @@ A place for the community to share configurations and custom pickers that dont f
   - [Live grep from project git root with fallback](#live-grep-from-project-git-root-with-fallback)
   - [Find files from project git root with fallback](#find-files-from-project-git-root-with-fallback)
   - [Find sibling files of current file](#find-sibling-files-of-current-file)
+  - [Find files using Ag](#find-files-using-ag)
 - [Previewer](#previewers)
   - [Disable highlighting for certain files](#disable-highlighting-for-certain-files)
   - [Ignore files bigger than a threshold](#ignore-files-bigger-than-a-threshold)
@@ -576,8 +577,9 @@ This function is basically `find_files()` but only for the directory containing 
 vim.keymap.set('n', '<leader>.', function() builtin.find_files({ cwd = vim.fn.expand('%:p:h') }) end)
 ```
 
-### Find files by Ag
+### Find files using Ag
 
+```lua
 telescope.setup({
   pickers = {
     find_files = {
@@ -586,6 +588,7 @@ telescope.setup({
   },
 
 })
+```
 
 ## Previewers
 
