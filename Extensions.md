@@ -115,6 +115,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-just.nvim](https://codeberg.org/elfahor/telescope-just.nvim) | A Telescope picker for [just](https://just.systems) |
 | [telescope-zotero.nvim](https://github.com/jmbuhr/telescope-zotero.nvim) | A Telescope picker for [Zotero](https://www.zotero.org/) |
 | [telescope-foldmarkers.nvim](https://github.com/gbirke/telescope-foldmarkers.nvim)| A Telescope picker for [Vim fold markers](https://vimdoc.sourceforge.net/htmldoc/fold.html#fold-marker). Build a navigable table of contents for long files in your comments. |
+| [jj_telescope](https://github.com/zschreur/jj_telescope) | A telescope picker to use with [Jujutsu repos](https://github.com/martinvonz/jj) |
 
 ### Extensions that offer Telescope integration for another plugin
 
