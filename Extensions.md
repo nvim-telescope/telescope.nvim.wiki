@@ -119,6 +119,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-jj.nvim](https://github.com/zschreur/telescope-jj.nvim) | A telescope picker to use with [Jujutsu repos](https://github.com/martinvonz/jj) |
 | [grit-telescope.nvim](https://github.com/noahbald/grit-telescope.nvim) | A telescope picker for [Grit](https://github.com/getgrit/gritql) |
 | [telescope-live-grep-args.nvim](https://github.com/nvim-telescope/telescope-live-grep-args.nvim) | Enables passing arguments to the grep command |
+| [telescope-rg.nvim](https://github.com/BlankTiger/telescope-rg.nvim) | Choose your own grep command and arguments on the fly if it outputs in vimgrep format |
 
 ### Extensions that offer Telescope integration for another plugin
 
