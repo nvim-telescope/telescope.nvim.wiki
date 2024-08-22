@@ -19,6 +19,7 @@ A place for the community to share configurations and custom pickers that dont f
   - [Find files from project git root with fallback](#find-files-from-project-git-root-with-fallback)
   - [Find sibling files of current file](#find-sibling-files-of-current-file)
   - [Find files using Ag](#find-files-using-ag)
+  - [Override `git_files` to use `jj`](#override-git-files-to-use-jj)
 - [Previewer](#previewers)
   - [Disable highlighting for certain files](#disable-highlighting-for-certain-files)
   - [Ignore files bigger than a threshold](#ignore-files-bigger-than-a-threshold)
@@ -588,6 +589,19 @@ telescope.setup({
   },
 
 })
+```
+
+### Override git files to use jj
+
+If you use [jujutsu](https://github.com/martinvonz/jj), you can override the `git_files` builtin picker to use `jj` instead of git.
+
+```lua
+local function jj_files()
+  require("telescope.builtin").git_files {
+    prompt_title = "jj Files",
+    git_command = { "jj", "file", "list", "--no-pager" },
+  }
+end
 ```
 
 ## Previewers
