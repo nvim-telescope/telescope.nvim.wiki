@@ -122,6 +122,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-live-grep-args.nvim](https://github.com/nvim-telescope/telescope-live-grep-args.nvim) | Enables passing arguments to the grep command |
 | [telescope-rg.nvim](https://github.com/BlankTiger/telescope-rg.nvim) | Choose your own grep command and arguments on the fly if it outputs in vimgrep format |
 | [feed.nvim](https://github.com/neo451/feed.nvim) | Browse and fuzz your way through your web feeds with telescope |
+| [telescope-hierarchy.nvim](https://github.com/jmacadie/telescope-hierarchy.nvim) | Explore the function call stack & class super/sub-types as a tree |
 
 ### Extensions that offer Telescope integration for another plugin
 
