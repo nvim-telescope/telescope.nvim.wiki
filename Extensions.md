@@ -125,6 +125,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [feed.nvim](https://github.com/neo451/feed.nvim) | Browse and fuzz your way through your web feeds with telescope |
 | [telescope-hierarchy.nvim](https://github.com/jmacadie/telescope-hierarchy.nvim) | Explore the function call stack & class super/sub-types as a tree |
 | [telescope-messages.nvim](https://github.com/d4wns-l1ght/telescope-messages.nvim) | Find a specific `message` | 
+| [telescope-cache](https://github.com/justpresident/telescope-cache) | Cache files from slow and remote filesystems for fast offline browsing| 
 
 ### Extensions that offer Telescope integration for another plugin
 
