@@ -127,6 +127,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-messages.nvim](https://github.com/d4wns-l1ght/telescope-messages.nvim) | Find a specific `message` | 
 | [telescope-cache](https://github.com/justpresident/telescope-cache) | Cache files from slow and remote filesystems for fast offline browsing| 
 | [telescope-docker-commands](https://github.com/zigotica/telescope-docker-commands.nvim) | Picker that lists docker container, image, volume, network, system actions. Setup allows for complete customization of commands and keymaps| 
+| [telescope-find-exe.nvim](https://github.com/aloussase/telescope-find-exe.nvim) | Find executable files in a given directory, copy the name to the clipboard or run them |
 
 ### Extensions that offer Telescope integration for another plugin
 
