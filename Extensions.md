@@ -128,7 +128,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-cache](https://github.com/justpresident/telescope-cache) | Cache files from slow and remote filesystems for fast offline browsing| 
 | [telescope-docker-commands](https://github.com/zigotica/telescope-docker-commands.nvim) | Picker that lists docker container, image, volume, network, system actions. Setup allows for complete customization of commands and keymaps| 
 | [telescope-find-exe.nvim](https://github.com/aloussase/telescope-find-exe.nvim) | Find executable files in a given directory, copy the name to the clipboard or run them |
-| [gitree.nvim](https://git.marliere.net/rbm/gitree.nvim) | List, select, add, move and remove git worktrees |
+| [gitree.nvim](https://github.com/rbmarliere/gitree.nvim) | List, select, add, move and remove git worktrees |
 
 ### Extensions that offer Telescope integration for another plugin
 
@@ -153,7 +153,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-lazy-plugins.nvim](https://github.com/polirritmico/telescope-lazy-plugins.nvim) | Integration for [Lazy.nvim](https://github.com/folke/lazy.nvim), quickly access configurations of plugins managed by lazy |
 | [toggleterm-manager.nvim](https://github.com/ryanmsnyder/toggleterm-manager.nvim)          | Customizable Telescope extension to manage [toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim) terminal buffers |
 | [telescope-gpt.nvim](https://github.com/HPRIOR/telescope-gpt)                              | Integration for [chatGPT.nvim](https://github.com/jackMort/ChatGPT.nvim)                                                  |
-| [telescope-cscope.nvim](https://git.marliere.net/rbm/telescope-cscope.nvim)              | Integration for [cscope_maps](https://github.com/dhananjaylatkar/cscope_maps.nvim)                                         |
+| [telescope-cscope.nvim](https://github.com/rbmarliere/telescope-cscope.nvim)              | Integration for [cscope_maps](https://github.com/dhananjaylatkar/cscope_maps.nvim)                                         |
 | [todo-nu-picker.nvim](https://github.com/petrisch/todo-nu-picker.nvim)              | Integration for [todo-nu](https://github.com/petrisch/todo-nu)                                         |
 | [telescope-resession.nvim](https://github.com/scottmckendry/telescope-resession.nvim)              | Integration for [resession.nvim](https://github.com/stevearc/resession.nvim)                                         |
 
