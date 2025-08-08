@@ -27,6 +27,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 
 | Extension                                                                                            | Description                                                                                                                                                 |
 |------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [telescope-box-drawing.nvim](https://github.com/nullromo/telescope-box-drawing.nvim)               | Picker for [box drawing characters](https://en.wikipedia.org/wiki/Box-drawing_characters) |
 | [telescope-git-branch.nvim](https://github.com/mrloop/telescope-git-branch.nvim)                     |  Find which files and preview what changes have been made on your git branch across multiple commits | 
 | [telescope-all-recent](https://github.com/prochri/telescope-all-recent.nvim)                         | (F)recency sorting for all Telescope pickers.                                                                                                               |
 | [http-codes.nvim](https://github.com/barrett-ruth/http-codes.nvim)                           | Quickly investigate HTTP status codes                                                                                                                       |
