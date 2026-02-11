@@ -130,6 +130,7 @@ The benchmark between fzf-native and fzy-native isn't that meaningful. The benef
 | [telescope-docker-commands](https://github.com/zigotica/telescope-docker-commands.nvim) | Picker that lists docker container, image, volume, network, system actions. Setup allows for complete customization of commands and keymaps| 
 | [telescope-find-exe.nvim](https://github.com/aloussase/telescope-find-exe.nvim) | Find executable files in a given directory, copy the name to the clipboard or run them |
 | [gitree.nvim](https://github.com/rbmarliere/gitree.nvim) | List, select, add, move and remove git worktrees |
+| [emotive.nvim](https://github.com/techne98/emotive.nvim) | An emoji picker for Telescope |
 
 ### Extensions that offer Telescope integration for another plugin
 
