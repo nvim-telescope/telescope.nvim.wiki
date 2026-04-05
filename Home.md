@@ -10,3 +10,4 @@ Welcome to the telescope.nvim wiki!
 * [Troubleshoot](Troubleshoot) - Help you troubleshoot problems and known
   conflicts
 * [FAQ](FAQ)
+* [Installation](https://github.com/nvim-telescope/telescope.nvim/wiki/Installation) - Installation setups for different plugin managers
