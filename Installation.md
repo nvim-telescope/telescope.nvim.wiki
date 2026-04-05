@@ -1,8 +1,8 @@
 # Installation
 
-## Required plugins
+### Required plugins
 * `nvim-tree/nvim-web-devicons` file icons 
-## Optional but recommended
+### Optional but recommended
 * `nvim-telescope/telescope-fzf-native.nvim` 
 
 ## Neovim Plugin Manager
